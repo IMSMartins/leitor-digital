@@ -4,9 +4,10 @@ Legenda: [U] depende do usuário · [A] o agente executa · ✅ feito
 
 ## Agora
 - [U] Cadastrar no Amazon Associados e informar a tag (BLOCKERS #1)
-- [U] Definir hospedagem/publicação e contato (BLOCKERS #2, #3)
+- ✅ Site publicado no GitHub Pages (2026-12-08)
+- [U] Verificação no Search Console (BLOCKERS #7)
 - [U] Criar conta GoatCounter (BLOCKERS #4)
-- [A] Depois da tag: `node build.mjs --prod`, publicar, enviar sitemap ao Search Console
+- [A] Depois da tag: definir `AMAZON_TAG` e redeploy; enviar o sitemap ao Search Console
 - [A] Trocar os links de busca por links diretos (/dp/) gerados no SiteStripe
 
 ## Conteúdo (A)
