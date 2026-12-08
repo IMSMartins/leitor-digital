@@ -12,7 +12,7 @@ Atualizado: 2026-12-08 (sessão 1, após a publicação)
 | A. Descobrir | ✅ Concluída | Comparativo com ≥15 oportunidades em `research/market-analysis.md` (17 oportunidades) |
 | B. Decidir | ✅ Concluída | Produto principal e 2 reservas com pontuação em `research/product-scoring.md` |
 | C. Habilitar | ⛔ Bloqueada (usuário) | Conta no Amazon Associados aprovada e tag `xxx-20` em mãos |
-| D. Construir | ✅ Concluída | Site com 9 páginas, quiz e rastreamento de cliques; 13 testes passando no CI |
+| D. Construir | ✅ Concluída | Site com 12 páginas, quiz e rastreamento de cliques; 13 testes passando no CI |
 | E. Publicar | 🟡 Parcial | Site no ar desde 2026-12-08 (as 9 páginas retornam 200; quiz verificado ao vivo). **Os links ainda não têm tag de afiliado.** Falta: a tag da Amazon e o envio ao Search Console |
 | F. Adquirir | 🟡 Planejado | Primeiras visitas orgânicas registradas no GoatCounter/Search Console |
 | G. Converter | ⏳ | ≥1 clique registrado para a Amazon |
