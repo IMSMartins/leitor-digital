@@ -1,6 +1,7 @@
 # BLOCKERS. Intervenções necessárias do usuário
 
-1. **Afiliação Amazon Associados** (agora com o site no ar para informar como canal: https://imsmartins.github.io/leitor-digital/)
+1. ✅ **Afiliação Amazon Associados**: tag `imsmartins-20`, ativa no site em 2026-12-08.
+   ~~antes:~~ (agora com o site no ar para informar como canal: https://imsmartins.github.io/leitor-digital/)
    - AÇÃO: cadastrar-se em https://associados.amazon.com.br com seus dados (CPF, dados de pagamento), informando o site como canal. Depois, enviar a tag (formato `algo-20`) por aqui.
    - MOTIVO: exige identidade, dados bancários/fiscais e aceite de contrato. Não posso fazer isso por você.
    - PRÓXIMA ETAPA: definir a variável `AMAZON_TAG` no repositório (`gh variable set AMAZON_TAG -R IMSMartins/leitor-digital -b xxx-20`); o deploy reconstrói o site com a tag.
@@ -17,7 +18,8 @@
    - AÇÃO: indicar um e-mail de contato para exibir no site (de preferência um e-mail criado só para o projeto).
    - MOTIVO: transparência/LGPD (canal para o titular de dados e para correções). Não vou expor um e-mail pessoal sem sua escolha.
 
-4. **GoatCounter (métricas sem cookies, grátis)**
+4. ✅ **GoatCounter**: código `imsmartins`, ativo em 2026-12-08.
+   ~~antes:~~
    - AÇÃO: criar uma conta em https://www.goatcounter.com e informar o código do site (ex.: `leitordigital`).
    - MOTIVO: criação de conta e aceite de termos.
    - PRÓXIMA ETAPA: ativar visitas e cliques no build.
@@ -29,7 +31,8 @@
 
 6. **(Opcional) Redes sociais**: perfis no Pinterest e no TikTok só podem ser criados e conectados por você.
 
-7. **Google Search Console**
+7. 🟡 **Google Search Console**: a meta tag já está publicada. **A propriedade foi criada para `https://github.com/IMSMartins/leitor-digital./` (errado).** Remover essa propriedade e criar uma de prefixo de URL para `https://imsmartins.github.io/leitor-digital/`, depois verificar por Tag HTML. Se o código mudar, enviá-lo.
+   ~~antes:~~
    - AÇÃO: em https://search.google.com/search-console, adicionar a propriedade de prefixo de URL `https://imsmartins.github.io/leitor-digital/`. Escolher a verificação por **tag HTML** e me enviar o código `content="..."`.
    - MOTIVO: só o proprietário pode verificar o site no Google com a conta dele.
    - PRÓXIMA ETAPA: incluir a meta tag, publicar e enviar `sitemap.xml`. (O robots.txt em subpasta não vale para o Google, então o sitemap precisa ser enviado pelo Search Console.)
