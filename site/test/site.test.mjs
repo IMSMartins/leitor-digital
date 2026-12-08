@@ -39,7 +39,8 @@ test('gera todas as páginas esperadas', () => {
   const expected = ['', 'qual-kindle-comprar', 'kindle-vs-kindle-paperwhite', 'kindle-colorsoft-vale-a-pena',
     'kindle-para-estudar-pdf', 'kindle-de-presente', 'sobre', 'divulgacao', 'privacidade',
     'kindle-unlimited-vale-a-pena', 'como-enviar-pdf-epub-para-kindle', 'kindle-paperwhite-signature-vale-a-pena',
-    'kindle-ou-celular-tablet', 'kindle-scribe-vale-a-pena'];
+    'kindle-ou-celular-tablet', 'kindle-scribe-vale-a-pena',
+    'kindle-antigo-parou-loja', 'kindle-para-manga-e-quadrinhos', 'kindle-para-idosos-vista-cansada'];
   for (const s of expected) assert.ok(existsSync(join(dist, s, 'index.html')), `falta /${s}`);
 });
 
