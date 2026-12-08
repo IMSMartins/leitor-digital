@@ -1,0 +1,11 @@
+{
+  "name": "leitor-digital",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:prod": "node build.mjs --prod",
+    "test": "node --test test/",
+    "serve": "npx --yes serve dist -l 5173"
+  }
+}

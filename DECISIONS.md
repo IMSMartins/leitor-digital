@@ -1,0 +1,20 @@
+# DECISIONS
+
+## 2026-12-08 — Produto principal: ecossistema Kindle via Amazon Associados
+- **Contexto:** a meta é contar 10 vendas, não maximizar receita. Não há audiência nem orçamento.
+- **Decisão:** linha Kindle 2026 (lançada no Brasil em 01/10/2026), com acessórios como complemento. Reservas: (1) livros físicos para presente, (2) Echo/Alexa. As duas usam a mesma afiliação Amazon.
+- **Por quê:** o produto é vendido oficialmente só pela Amazon; a janela de 24h conta qualquer compra; a confiança na marca é alta; é período de Natal; a demanda por "qual comprar" é nova. Pontuação: 7,25 contra 6,30 da melhor alternativa (`research/product-scoring.md`).
+- **Riscos:** comissão de ~9,5% ainda não confirmada no painel; concorrência de grandes portais no SEO; Paperwhite e Colorsoft sem data de entrega no fim de novembro; regra de 3 vendas em 180 dias.
+- **Gatilho de revisão:** até 2027-02-15, se houver mais de 300 cliques qualificados e 0 vendas, ou mais de 2.000 visitas com CTR abaixo de 2%.
+
+## 2026-12-08 — Stack: site estático + GitHub Pages + GoatCounter
+- **Por quê:** grátis, rápido, sem servidor para manter, cookieless (não exige banner de consentimento para métricas agregadas). Next.js/Supabase seriam complexidade desnecessária nesta fase.
+
+## 2026-12-08 — Links por busca na Amazon (`/s?k=...&tag=`) em vez de `/dp/ASIN`
+- **Por quê:** os ASINs dos modelos 2026 não foram verificados, e um ASIN errado levaria a um produto errado. Trocar por links diretos quando a conta estiver ativa (o SiteStripe gera o link correto).
+
+## 2026-12-08 — Conteúdo baseado em especificações, sem "teste próprio"
+- Não testamos os aparelhos. Toda página cita fontes, sinaliza dados de fonte única e usa "preço de lançamento". Não há depoimentos, notas ou escassez.
+
+## 2026-12-08 — Canais: SEO + Pinterest + vídeos curtos (BookTok)
+- Grupos de oferta foram descartados: sem comunidade própria, divulgar neles seria spam.

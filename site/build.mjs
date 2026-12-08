@@ -1,0 +1,87 @@
+// Gerador estático sem dependências: src/pages/*.html -> dist/
+// Uso: node build.mjs            (dev: aceita tag de afiliado vazia)
+//      node build.mjs --prod     (falha se faltar tag ou siteUrl)
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, cpSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = dirname(fileURLToPath(import.meta.url));
+const prod = process.argv.includes('--prod');
+const cfg = JSON.parse(readFileSync(join(root, 'config.json'), 'utf8'));
+// Variáveis de ambiente têm prioridade (para CI): AMAZON_TAG, SITE_URL, GOATCOUNTER
+cfg.amazonTag = process.env.AMAZON_TAG ?? cfg.amazonTag;
+cfg.siteUrl = (process.env.SITE_URL ?? cfg.siteUrl).replace(/\/$/, '');
+cfg.goatcounter = process.env.GOATCOUNTER ?? cfg.goatcounter;
+cfg.contact = process.env.CONTACT ?? cfg.contact;
+
+if (prod && (!cfg.amazonTag || !cfg.siteUrl || !cfg.contact)) {
+  console.error('ERRO: build --prod exige amazonTag, siteUrl e contact em config.json (ou AMAZON_TAG / SITE_URL).');
+  process.exit(1);
+}
+
+export function amazonUrl(query, tag) {
+  const u = new URL('https://www.amazon.com.br/s');
+  u.searchParams.set('k', query);
+  if (tag) u.searchParams.set('tag', tag);
+  return u.toString();
+}
+
+function parsePage(raw) {
+  const m = raw.match(/^<!--\s*([\s\S]*?)-->\s*/);
+  const meta = {};
+  if (m) for (const line of m[1].split('\n')) {
+    const i = line.indexOf(':');
+    if (i > 0) meta[line.slice(0, i).trim()] = line.slice(i + 1).trim();
+  }
+  return { meta, body: m ? raw.slice(m[0].length) : raw };
+}
+
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+
+const layout = readFileSync(join(root, 'src', 'layout.html'), 'utf8');
+const pagesDir = join(root, 'src', 'pages');
+const dist = join(root, 'dist');
+rmSync(dist, { recursive: true, force: true });
+mkdirSync(dist, { recursive: true });
+cpSync(join(root, 'src', 'assets'), join(dist, 'assets'), { recursive: true });
+
+const analytics = cfg.goatcounter
+  ? `<script data-goatcounter="https://${esc(cfg.goatcounter)}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`
+  : '';
+
+// Sites em subpasta (ex.: usuario.github.io/repo) precisam de prefixo nos caminhos absolutos
+const basePath = cfg.siteUrl ? new URL(cfg.siteUrl).pathname.replace(/\/$/, '') : '';
+const withBase = (s) => basePath ? s.replace(/(href|src)="\/(?!\/)/g, `$1="${basePath}/`) : s;
+
+const urls = [];
+for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort()) {
+  const { meta, body } = parsePage(readFileSync(join(pagesDir, file), 'utf8'));
+  const slug = file === 'index.html' ? '' : file.replace(/\.html$/, '');
+  const path = slug ? `/${slug}/` : '/';
+  const canonical = cfg.siteUrl + path;
+  let html = body.replace(/\{\{amz:([^}]+)\}\}/g, (_, q) => esc(amazonUrl(q.trim(), cfg.amazonTag)));
+  html = html.replaceAll('{{contact}}', esc(cfg.contact || '[contato a definir]'));
+  const page = layout
+    .replaceAll('{{title}}', esc(meta.title || cfg.siteName))
+    .replaceAll('{{description}}', esc(meta.description || ''))
+    .replaceAll('{{canonical}}', esc(canonical))
+    .replaceAll('{{siteName}}', esc(cfg.siteName))
+    .replaceAll('{{updated}}', esc(meta.updated || ''))
+    .replaceAll('{{analytics}}', analytics)
+    .replaceAll('{{contact}}', esc(cfg.contact || '[contato a definir]'))
+    .replace('{{content}}', () => html);
+  const outDir = slug ? join(dist, slug) : dist;
+  mkdirSync(outDir, { recursive: true });
+  writeFileSync(join(outDir, 'index.html'), withBase(page));
+  if (meta.noindex !== 'true') urls.push({ loc: canonical, lastmod: meta.updated });
+}
+
+writeFileSync(join(dist, 'sitemap.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+  urls.map((u) => `  <url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n') +
+  `\n</urlset>\n`);
+writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${cfg.siteUrl}/sitemap.xml\n`);
+writeFileSync(join(dist, '.nojekyll'), '');
+if (existsSync(join(root, 'src', '404.html'))) cpSync(join(root, 'src', '404.html'), join(dist, '404.html'));
+
+console.log(`OK: ${urls.length} páginas em dist/ (${prod ? 'prod' : 'dev'}; tag ${cfg.amazonTag ? 'definida' : 'AUSENTE'})`);

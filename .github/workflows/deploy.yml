@@ -1,0 +1,45 @@
+# Publica o site no GitHub Pages a cada push na main.
+# Configurar em Settings > Secrets and variables > Actions > Variables:
+#   AMAZON_TAG (ex.: seutag-20), SITE_URL (ex.: https://usuario.github.io/leitor-digital), CONTACT, GOATCOUNTER (opcional)
+# A tag de afiliado é pública (aparece nos links), por isso pode ser variável, não segredo.
+name: deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+        working-directory: site
+      - run: node build.mjs --prod
+        working-directory: site
+        env:
+          AMAZON_TAG: ${{ vars.AMAZON_TAG }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          CONTACT: ${{ vars.CONTACT }}
+          GOATCOUNTER: ${{ vars.GOATCOUNTER }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

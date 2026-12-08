@@ -1,0 +1,43 @@
+<!--
+title: Quiz: qual Kindle comprar? Descubra em 1 minuto (2026)
+description: Responda 4 perguntas sobre como você lê e veja qual modelo da linha Kindle 2026 combina com você: Kindle, Paperwhite, Colorsoft, Signature ou Scribe.
+updated: 2026-12-08
+-->
+<h1>Qual Kindle comprar? Faça o quiz</h1>
+<p class="lead">São 4 perguntas sobre como você lê. A recomendação usa as especificações públicas dos modelos 2026. Nenhum dado seu é armazenado.</p>
+
+<form id="quiz" class="quiz">
+  <fieldset>
+    <legend>1. O que você mais vai ler?</legend>
+    <label><input type="radio" name="uso" value="livros">Livros (romances, não ficção)</label>
+    <label><input type="radio" name="uso" value="quadrinhos">Quadrinhos, mangás ou livros infantis ilustrados</label>
+    <label><input type="radio" name="uso" value="pdf">PDFs, apostilas, artigos, e quero fazer anotações à mão</label>
+  </fieldset>
+  <fieldset>
+    <legend>2. Onde você costuma ler?</legend>
+    <label><input type="radio" name="local" value="casa">Quase sempre em casa</label>
+    <label><input type="radio" name="local" value="fora">Também na rua, em viagens, na praia ou na piscina</label>
+  </fieldset>
+  <fieldset>
+    <legend>3. Quanto pretende investir?</legend>
+    <label><input type="radio" name="orcamento" value="baixo">O mínimo possível (até ~R$ 900)</label>
+    <label><input type="radio" name="orcamento" value="medio">Pago mais por um aparelho melhor (~R$ 1.100–1.500)</label>
+    <label><input type="radio" name="orcamento" value="alto">Quero o mais completo</label>
+  </fieldset>
+  <fieldset>
+    <legend>4. Você lê bastante à noite, antes de dormir?</legend>
+    <label><input type="radio" name="noite" value="sim">Sim</label>
+    <label><input type="radio" name="noite" value="nao">Não muito</label>
+  </fieldset>
+  <button class="btn" type="submit">Ver minha recomendação</button>
+</form>
+
+<div id="quiz-result" aria-live="polite"></div>
+
+<template id="r-basico"><div class="card result"><h2>Recomendado: Kindle (básico)</h2><p>Você lê sobretudo em casa e quer gastar pouco. O Kindle de 6" (16 GB, lançado a R$ 899) lê os mesmos livros que os modelos caros. Ele <strong>não tem resistência à água</strong> nem luz quente ajustável, o que pesa menos no seu caso.</p><a class="cta" data-aff="quiz-basico" href="{{amz:Kindle 16GB 2026}}" rel="sponsored nofollow noopener" target="_blank">Ver preço atual do Kindle</a><p class="note">Se ler fora de casa com frequência, considere o <a href="/kindle-vs-kindle-paperwhite/">Paperwhite</a>.</p></div></template>
+<template id="r-paperwhite"><div class="card result"><h2>Recomendado: Kindle Paperwhite</h2><p>Tela maior (7"), resistência à água e bateria de até 12 semanas, segundo a Amazon. É o modelo mais citado como equilíbrio entre preço e recursos (lançamento: R$ 1.149). Um dos guias consultados informa que ele tem luz quente ajustável, útil para leitura à noite.</p><a class="cta" data-aff="quiz-paperwhite" href="{{amz:Kindle Paperwhite 16GB}}" rel="sponsored nofollow noopener" target="_blank">Ver preço atual do Paperwhite</a><p class="note">Compare com o modelo básico em <a href="/kindle-vs-kindle-paperwhite/">Kindle × Paperwhite</a>.</p></div></template>
+<template id="r-colorsoft"><div class="card result"><h2>Recomendado: Kindle Colorsoft</h2><p>Se cor faz diferença no que você lê (quadrinhos, mangás coloridos, livros infantis), o Colorsoft é o único Kindle com tela colorida de 7". Lançamento: R$ 1.499.</p><a class="cta" data-aff="quiz-colorsoft" href="{{amz:Kindle Colorsoft}}" rel="sponsored nofollow noopener" target="_blank">Ver preço atual do Colorsoft</a><p class="note">Leia antes: <a href="/kindle-colorsoft-vale-a-pena/">Colorsoft vale a pena?</a></p></div></template>
+<template id="r-signature"><div class="card result"><h2>Recomendado: Paperwhite Signature Edition</h2><p>Para quem quer o mais completo em leitura de texto: 32 GB, traseira de alumínio, ajuste automático da luz, toque duplo para virar a página e base de carregamento por contato (lançamento: R$ 1.349). Se ler quadrinhos coloridos, existe também o Colorsoft Signature (R$ 1.749).</p><a class="cta" data-aff="quiz-signature" href="{{amz:Kindle Paperwhite Signature Edition}}" rel="sponsored nofollow noopener" target="_blank">Ver preço atual do Signature</a></div></template>
+<template id="r-scribe"><div class="card result"><h2>Recomendado: Kindle Scribe</h2><p>Para PDFs e anotações, uma tela pequena atrapalha. O Scribe tem tela grande e caneta para escrever direto no documento. Um dos guias consultados aponta que a versão de 16 GB não tem luz frontal, o que dificulta a leitura no escuro. Confira esse detalhe na página do produto.</p><a class="cta" data-aff="quiz-scribe" href="{{amz:Kindle Scribe}}" rel="sponsored nofollow noopener" target="_blank">Ver preço atual do Scribe</a><p class="note">Mais detalhes em <a href="/kindle-para-estudar-pdf/">Kindle para estudar e ler PDF</a>.</p></div></template>
+
+<p class="note">Como decidimos: PDFs e anotações levam ao Scribe. Cor leva ao Colorsoft, ou ao Paperwhite quando o orçamento é baixo. Orçamento mínimo, leitura em casa e pouca leitura noturna levam ao Kindle básico. "O mais completo" leva ao Signature. Nos demais casos, o Paperwhite.</p>
