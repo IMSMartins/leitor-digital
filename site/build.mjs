@@ -78,6 +78,11 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort
     ? `<a href="${esc(cfg.contact)}" rel="noopener">${esc(cfg.contact.replace(/^https?:\/\//, ''))}</a>`
     : esc(cfg.contact || '[contato a definir]');
   html = html.replaceAll('{{contact}}', contactHtml);
+  // Imagem do pin: og:image + bloco visível (permite salvar no Pinterest a partir da página)
+  const ogImage = meta.pin ? `<meta property="og:image" content="${esc(cfg.siteUrl)}/assets/pins/${esc(meta.pin)}.png">` : '';
+  if (meta.pin) html += `
+<figure class="pin"><img src="/assets/pins/${esc(meta.pin)}.png" alt="${esc(meta.pinAlt || '')}" width="1000" height="1500" loading="lazy"><figcaption>Gostou? Salve este guia no Pinterest para consultar depois.</figcaption></figure>
+`;
   const page = layout
     .replaceAll('{{title}}', esc(meta.title || cfg.siteName))
     .replaceAll('{{description}}', esc(meta.description || ''))
@@ -86,6 +91,7 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort
     .replaceAll('{{updated}}', esc(meta.updated || ''))
     .replaceAll('{{analytics}}', analytics)
     .replaceAll('{{verification}}', verification + tagMeta)
+    .replaceAll('{{ogImage}}', ogImage)
     .replaceAll('{{contact}}', esc(cfg.contact || '[contato a definir]'))
     .replace('{{content}}', () => html);
   const outDir = slug ? join(dist, slug) : dist;

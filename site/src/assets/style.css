@@ -38,3 +38,4 @@ th{background:#f2efe8}
 #quiz-result{scroll-margin-top:20px}
 .result{border:2px solid var(--accent)}
 @media (max-width:520px){nav a{margin-left:10px}body{font-size:16px}}
+.pin{margin:32px auto 0;max-width:320px;text-align:center}.pin img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}.pin figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}

@@ -124,3 +124,18 @@ test('tags por canal: meta só aparece quando configurado', () => {
   execFileSync(process.execPath, ['build.mjs', '--prod'], { cwd: root, env: { ...env, TAGS_BY_SOURCE: '' }, stdio: 'pipe' });
   assert.doesNotMatch(readFileSync(join(dist, 'index.html'), 'utf8'), /aff-tags/);
 });
+
+test('páginas com pin têm og:image absoluta e imagem existente', () => {
+  execFileSync(process.execPath, ['build.mjs', '--prod'], { cwd: root, env: { ...process.env, AMAZON_TAG: TAG, SITE_URL: SITE, CONTACT: 'x' }, stdio: 'pipe' });
+  let n = 0;
+  for (const p of pages()) {
+    const h = readFileSync(p, 'utf8');
+    const m = h.match(/<meta property="og:image" content="([^"]+)">/);
+    if (!m) continue;
+    n++;
+    assert.ok(m[1].startsWith(SITE + '/assets/pins/'), m[1]);
+    assert.ok(existsSync(join(dist, m[1].slice(SITE.length + 1))), m[1]);
+    assert.match(h, /<figure class="pin"><img src="\/leitor\/assets\/pins\/[a-z0-9-]+\.png" alt="[^"]{10,}"/);
+  }
+  assert.equal(n, 6);
+});
