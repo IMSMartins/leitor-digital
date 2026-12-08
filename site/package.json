@@ -5,7 +5,7 @@
   "scripts": {
     "build": "node build.mjs",
     "build:prod": "node build.mjs --prod",
-    "test": "node --test test/",
+    "test": "node --test \"test/*.test.mjs\"",
     "serve": "npx --yes serve dist -l 5173"
   }
 }

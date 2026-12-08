@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - run: npm test
         working-directory: site
       # Sem AMAZON_TAG o site publica com links sem tag (antes da aprovação da afiliação)
