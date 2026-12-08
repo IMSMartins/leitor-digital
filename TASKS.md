@@ -22,7 +22,7 @@ Legenda: [U] depende do usuário · [A] o agente executa · ✅ feito
 - ✅ Kindle × celular/tablet para ler (/kindle-ou-celular-tablet/, 2026-12-08)
 - ✅ Kindle Scribe: guia próprio (/kindle-scribe-vale-a-pena/, 3 versões e preços confirmados em TechTudo e CartaCapital, 2026-12-08)
 - ✅ Kindle antigo sem loja (/kindle-antigo-parou-loja/), Kindle para mangá (/kindle-para-manga-e-quadrinhos/), Kindle para idosos (/kindle-para-idosos-vista-cansada/), publicados em 2026-12-08
-- [U] Pedir indexação das 3 URLs novas no Search Console
+- ✅ Indexação das 3 URLs novas solicitada pelo usuário (2026-12-08)
 - [ ] Ideias seguintes: capa para Kindle (como acertar o modelo), Kindle para crianças (verificar se há edição Kids no BR), Kobo × Kindle (verificar venda no BR)
 - [ ] Reverificar a página oficial do Kindle Unlimited (nome/preço) quando acessível
 - [ ] Imagens OG/pins 1000×1500
