@@ -18,3 +18,9 @@
 
 ## 2026-12-08 — Canais: SEO + Pinterest + vídeos curtos (BookTok)
 - Grupos de oferta foram descartados: sem comunidade própria, divulgar neles seria spam.
+
+## 2026-12-08 — Metas escalonadas e prazo estimado
+- **Meta 1:** 10 vendas confirmadas. Estimativa realista: **fim de março de 2027** (faixa: fim de janeiro, no cenário otimista, a junho de 2027, no pessimista).
+- **Depois:** 30 vendas acumuladas e então 100. A próxima meta só é definida depois de bater a anterior, com base na conversão real observada.
+- **Premissas:** site novo, sem autoridade no Google (tráfego orgânico relevante leva de 2 a 4 meses), conta nova no Pinterest e orçamento R$ 0. Para 10 vendas estimamos de 150 a 300 cliques na Amazon, ou seja, de 1.500 a 3.000 visitas (não verificado; revisar com dados reais em 15/12 e 15/01).
+- **Risco:** a Amazon Associados costuma exigir vendas qualificadas nos primeiros 180 dias para manter a conta. Conferir a regra exata no painel/termos.
