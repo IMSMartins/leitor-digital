@@ -8,6 +8,23 @@
       }
     } catch (e) { /* rastreamento nunca deve impedir a navegação */ }
   }
+  // Atribuição por canal: quem chega com ?utm_source=X usa a tag da Amazon mapeada para X (se houver)
+  try {
+    var meta = document.querySelector('meta[name="aff-tags"]');
+    var map = meta ? JSON.parse(meta.content) : {};
+    var src = new URLSearchParams(location.search).get('utm_source');
+    if (src) sessionStorage.setItem('aff-src', src);
+    src = sessionStorage.getItem('aff-src');
+    var chTag = src && map[src];
+  } catch (e) { /* em caso de erro, mantém a tag padrão */ }
+  function retag(root) {
+    if (!chTag) return;
+    root.querySelectorAll('a[href*="amazon.com.br"]').forEach(function (a) {
+      var u = new URL(a.href); u.searchParams.set('tag', chTag); a.href = u.toString();
+    });
+  }
+  retag(document);
+
   document.addEventListener('click', function (ev) {
     var a = ev.target.closest && ev.target.closest('a[data-aff]');
     if (a) track(a.getAttribute('data-aff') + '@' + location.pathname);
@@ -33,6 +50,7 @@
     var tpl = document.getElementById('r-' + pick);
     var out = document.getElementById('quiz-result');
     out.innerHTML = tpl.innerHTML;
+    retag(out);
     out.scrollIntoView({ behavior: 'smooth' });
     track('quiz-resultado-' + pick);
   });

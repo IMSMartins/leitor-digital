@@ -26,7 +26,10 @@ Legenda: [U] depende do usuário · [A] o agente executa · ✅ feito
 
 ## Aquisição
 - ✅ Plano de canais e roteiros (`research/acquisition-plan.md`)
-- [U] Criar perfis Pinterest/TikTok (contas no nome do usuário) ou aprovar que fiquem para depois
+- ✅ Pinterest escolhido (2026-12-08): 6 pins prontos em `marketing/pinterest/out/` + roteiro `marketing/pinterest/PUBLICAR.md`
+- [U] Criar conta comercial no Pinterest e agendar os 6 pins (1 a 2 por dia)
+- [U] Criar o ID de rastreamento `imsmartins-pin-20` na Amazon → [A] definir a variável `TAGS_BY_SOURCE={"pinterest":"imsmartins-pin-20"}` e fazer o deploy
+- [A] Após 7 dias de pins: analisar visitas `utm_source=pinterest` e cliques no GoatCounter, e criar novas variações dos pins que funcionarem
 - [A] Calendário: 3 pins/dia + 1 vídeo/dia por 14 dias (depois que os perfis existirem)
 
 ## Operação

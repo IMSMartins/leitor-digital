@@ -1,0 +1,81 @@
+[
+  {
+    "id": "pin1-qual-kindle",
+    "theme": "teal",
+    "kicker": "Guia 2026",
+    "headline": "Qual Kindle comprar?",
+    "items": ["Kindle: o mais barato, para ler em casa", "Paperwhite: resiste à água, bateria maior", "Colorsoft: tela colorida para HQ e mangá", "Scribe: PDFs e anotações com caneta"],
+    "cta": "Compare os modelos novos",
+    "path": "/",
+    "board": "Kindle e leitura digital",
+    "title": "Qual Kindle comprar em 2026? Guia rápido dos modelos novos",
+    "description": "Kindle, Paperwhite, Colorsoft ou Scribe? Veja em 1 minuto para quem é cada modelo da linha 2026 no Brasil: tela, resistência à água, bateria e preço de lançamento. #kindle #leituradigital #ebook #dicasdeleitura",
+    "alt": "Guia ilustrado: qual Kindle comprar em 2026, com resumo de quatro modelos"
+  },
+  {
+    "id": "pin2-kindle-vs-paperwhite",
+    "theme": "cream",
+    "kicker": "Comparativo",
+    "headline": "Kindle ou Paperwhite?",
+    "items": ["Tela: 6\" × 7\"", "Água: não × sim", "Bateria: até 6 × até 12 semanas*", "Lançamento: R$ 899 × R$ 1.149"],
+    "cta": "Vale pagar a diferença?",
+    "note": "*dados declarados pela Amazon",
+    "path": "/kindle-vs-kindle-paperwhite/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle ou Kindle Paperwhite? 4 diferenças que importam (2026)",
+    "description": "Tela, resistência à água, bateria e preço: o que muda entre o Kindle básico e o Paperwhite da linha 2026, e para quem cada um faz sentido. #kindle #kindlepaperwhite #leitura #ebook",
+    "alt": "Comparação lado a lado entre Kindle e Kindle Paperwhite: tela, água, bateria e preço"
+  },
+  {
+    "id": "pin3-presente",
+    "theme": "red",
+    "kicker": "Natal 2026",
+    "headline": "Kindle de presente: qual escolher?",
+    "items": ["Lê pouco → Kindle básico", "Lê muito, até na praia → Paperwhite", "Ama HQ e mangá → Colorsoft", "Confira o prazo de entrega!"],
+    "cta": "Guia de presente completo",
+    "path": "/kindle-de-presente/",
+    "board": "Presentes para quem ama ler",
+    "title": "Kindle de presente: como escolher o modelo certo (Natal 2026)",
+    "description": "Vai dar um Kindle de presente? Escolha pelo perfil de quem vai ganhar: leitor iniciante, leitor de praia ou fã de quadrinhos. Inclui cuidados com prazo de entrega. #presentedenatal #kindle #presenteparaleitores #natal2026",
+    "alt": "Guia de presente: qual Kindle dar conforme o perfil do leitor"
+  },
+  {
+    "id": "pin4-pdf",
+    "theme": "navy",
+    "kicker": "Estudos",
+    "headline": "Kindle para estudar: funciona com PDF?",
+    "items": ["Livros digitais: ótimo em qualquer modelo", "PDF A4 em tela de 6–7\": fica pequeno", "Anotar à mão: só no Scribe", "Envie PDF por e-mail ou app"],
+    "cta": "Veja qual modelo serve",
+    "path": "/kindle-para-estudar-pdf/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle para estudar e ler PDF: o que funciona e o que não funciona",
+    "description": "Concurso, faculdade, apostilas em PDF: quando o Kindle ajuda nos estudos, por que PDFs ficam pequenos em telas de 6–7\" e quando o Kindle Scribe faz sentido. #estudos #concursos #kindle #dicasdeestudo",
+    "alt": "Infográfico: usar o Kindle para estudar com PDF, prós e limitações"
+  },
+  {
+    "id": "pin5-quiz",
+    "theme": "yellow",
+    "kicker": "Quiz",
+    "headline": "Descubra seu Kindle em 4 perguntas",
+    "items": ["O que você lê?", "Onde você lê?", "Quanto quer investir?", "Lê à noite?"],
+    "cta": "Fazer o quiz grátis",
+    "path": "/qual-kindle-comprar/",
+    "board": "Kindle e leitura digital",
+    "title": "Quiz: qual Kindle é para você? Responda 4 perguntas",
+    "description": "Responda 4 perguntas sobre como você lê e descubra qual Kindle combina com você: básico, Paperwhite, Colorsoft, Signature ou Scribe. Sem cadastro. #kindle #quiz #leitores #booktokbrasil",
+    "alt": "Quiz com quatro perguntas para descobrir qual Kindle comprar"
+  },
+  {
+    "id": "pin6-unlimited",
+    "theme": "teal",
+    "kicker": "Assinatura",
+    "headline": "Kindle Unlimited vale a pena?",
+    "items": ["R$ 24,90 por mês", "Até 20 livros ao mesmo tempo", "Não precisa ter Kindle", "Cancele quando quiser"],
+    "cta": "Faça a conta antes de assinar",
+    "path": "/kindle-unlimited-vale-a-pena/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle Unlimited vale a pena em 2026? Preço e a conta que importa",
+    "description": "Quanto custa o Kindle Unlimited no Brasil, quantos livros dá para pegar e quantos você precisa ler por mês para compensar. Confira antes de assinar. #kindleunlimited #ebooks #leitura #dicasdelivros",
+    "alt": "Resumo do Kindle Unlimited: preço, limite de livros e regras"
+  }
+]

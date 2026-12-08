@@ -33,6 +33,7 @@ jobs:
           CONTACT: ${{ vars.CONTACT }}
           GOATCOUNTER: ${{ vars.GOATCOUNTER }}
           GOOGLE_VERIFICATION: ${{ vars.GOOGLE_VERIFICATION }}
+          TAGS_BY_SOURCE: ${{ vars.TAGS_BY_SOURCE }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist

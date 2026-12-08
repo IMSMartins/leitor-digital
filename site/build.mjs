@@ -16,6 +16,9 @@ cfg.siteUrl = (process.env.SITE_URL ?? cfg.siteUrl).replace(/\/$/, '');
 cfg.goatcounter = process.env.GOATCOUNTER ?? cfg.goatcounter;
 cfg.contact = process.env.CONTACT ?? cfg.contact;
 cfg.googleVerification = process.env.GOOGLE_VERIFICATION ?? cfg.googleVerification;
+// Tags da Amazon por origem do visitante (utm_source), ex.: {"pinterest":"imsmartins-pin-20"}.
+// Só incluir IDs de rastreamento que JÁ EXISTEM no painel da Amazon.
+cfg.tagsBySource = process.env.TAGS_BY_SOURCE ? JSON.parse(process.env.TAGS_BY_SOURCE) : (cfg.tagsBySource || {});
 
 if (prod && ((!cfg.amazonTag && !allowUntagged) || !cfg.siteUrl || !cfg.contact)) {
   console.error('ERRO: build --prod exige amazonTag, siteUrl e contact em config.json (ou AMAZON_TAG / SITE_URL).');
@@ -60,6 +63,10 @@ const verification = cfg.googleVerification
   ? `<meta name="google-site-verification" content="${esc(cfg.googleVerification)}">`
   : '';
 
+const tagMeta = Object.keys(cfg.tagsBySource).length
+  ? `<meta name="aff-tags" content="${esc(JSON.stringify(cfg.tagsBySource))}">`
+  : '';
+
 const urls = [];
 for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort()) {
   const { meta, body } = parsePage(readFileSync(join(pagesDir, file), 'utf8'));
@@ -78,7 +85,7 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort
     .replaceAll('{{siteName}}', esc(cfg.siteName))
     .replaceAll('{{updated}}', esc(meta.updated || ''))
     .replaceAll('{{analytics}}', analytics)
-    .replaceAll('{{verification}}', verification)
+    .replaceAll('{{verification}}', verification + tagMeta)
     .replaceAll('{{contact}}', esc(cfg.contact || '[contato a definir]'))
     .replace('{{content}}', () => html);
   const outDir = slug ? join(dist, slug) : dist;

@@ -116,3 +116,11 @@ test('--allow-untagged publica sem tag, mas ainda exige siteUrl e contato', () =
   assert.throws(() => execFileSync(process.execPath, ['build.mjs', '--prod', '--allow-untagged'],
     { cwd: root, env: { ...env, CONTACT: '' }, stdio: 'pipe' }));
 });
+
+test('tags por canal: meta só aparece quando configurado', () => {
+  const env = { ...process.env, AMAZON_TAG: TAG, SITE_URL: SITE, CONTACT: 'x', TAGS_BY_SOURCE: '{"pinterest":"teste-pin-20"}' };
+  execFileSync(process.execPath, ['build.mjs', '--prod'], { cwd: root, env, stdio: 'pipe' });
+  assert.match(readFileSync(join(dist, 'index.html'), 'utf8'), /<meta name="aff-tags" content="\{&quot;pinterest&quot;:&quot;teste-pin-20&quot;\}">/);
+  execFileSync(process.execPath, ['build.mjs', '--prod'], { cwd: root, env: { ...env, TAGS_BY_SOURCE: '' }, stdio: 'pipe' });
+  assert.doesNotMatch(readFileSync(join(dist, 'index.html'), 'utf8'), /aff-tags/);
+});
