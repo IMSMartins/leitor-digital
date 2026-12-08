@@ -25,7 +25,7 @@ Atualizado: 2026-12-08 (sessão 1, após a publicação)
 - Rastreamento (GoatCounter `imsmartins`): script carregando ao vivo (verificado em 2026-12-08). Os eventos de clique ainda não foram vistos no painel (validação pelo usuário).
 - Importador de vendas (`site/scripts/sales.mjs`): desenvolvido, testado com CSV sintético. **O formato real do relatório da Amazon BR ainda não foi validado.**
 - Deploy (`.github/workflows/deploy.yml`): **operacional**. Execução bem-sucedida em 2026-12-08. Sem a variável `AMAZON_TAG`, publica com `--allow-untagged`.
-- Pinterest: 6 pins desenvolvidos (`marketing/pinterest/`), **não publicados**: aguardando a conta do usuário. Atribuição por canal (`TAGS_BY_SOURCE`) desenvolvida e testada localmente, **desligada** até o ID `imsmartins-pin-20` existir.
+- Pinterest: 6 pins desenvolvidos (`marketing/pinterest/`), **não publicados**: aguardando a conta do usuário. Atribuição por canal **operacional**: visitas com utm_source=pinterest usam `imsmartins-pin-20`, e as demais usam `imsmartins-20` (verificado ao vivo em 2026-12-08). Pastas criadas; pins ainda não publicados.
 - TikTok/Reels: só roteiros (`research/acquisition-plan.md`).
 - Automação recorrente: **não configurada**. Ver BLOCKERS.md (depende de a pasta do projeto ser permanente).
 

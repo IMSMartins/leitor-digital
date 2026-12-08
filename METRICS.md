@@ -21,5 +21,7 @@ Comissões confirmadas: R$ 0,00
 
 Gastos acumulados: **R$ 0**.
 
+Nota (2026-12-08): 1 a 2 visualizações de /kindle-de-presente/ no GoatCounter podem ser testes do agente. Desconsiderar.
+
 ## Estimativas (não observadas)
 - Comissão por Paperwhite: ~R$ 109 (9,5% de R$ 1.149; taxa não confirmada no painel).
