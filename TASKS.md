@@ -28,10 +28,10 @@ Legenda: [U] depende do usuário · [A] o agente executa · ✅ feito
 - ✅ Plano de canais e roteiros (`research/acquisition-plan.md`)
 - ✅ Pinterest escolhido (2026-12-08): 6 pins prontos em `marketing/pinterest/out/` + roteiro `marketing/pinterest/PUBLICAR.md`
 - ✅ Conta comercial no Pinterest (perfil `imsmartins0725`, nome exibido "LM Consult") e pastas públicas "Kindle e leitura digital" e "Presentes para quem ama ler" (criadas em 2026-12-08)
-- [U] Agendar os 6 pins (1 a 2 por dia, começando pelo pin 3)
+- ✅ 6 pins agendados (2026-12-08), 1 por dia às 20:00 de 08/12 a 13/12 (ordem 3, 1, 2, 5, 4, 6), com links UTM e sem o rótulo de IA. Conferido em "Pins agendados" no perfil
 - [U] (Opcional) Renomear o perfil do Pinterest para "Leitor Digital" e ajustar a bio
 - ✅ ID `imsmartins-pin-20` criado e ativo no site para visitas com utm_source=pinterest (verificado ao vivo em 2026-12-08)
-- [A] Após 7 dias de pins: analisar visitas `utm_source=pinterest` e cliques no GoatCounter, e criar novas variações dos pins que funcionarem
+- [A] A partir de 2026-12-15 (7 dias de pins): analisar visitas `utm_source=pinterest` e cliques no GoatCounter, e criar novas variações dos pins que funcionarem
 - [A] Calendário: 3 pins/dia + 1 vídeo/dia por 14 dias (depois que os perfis existirem)
 
 ## Operação
