@@ -35,6 +35,8 @@ Legenda: [U] depende do usuário · [A] o agente executa · ✅ feito
 - [U] (Opcional) Renomear o perfil do Pinterest para "Leitor Digital" e ajustar a bio
 - ✅ ID `imsmartins-pin-20` criado e ativo no site para visitas com utm_source=pinterest (verificado ao vivo em 2026-12-08)
 - [A] A partir de 2026-12-15 (7 dias de pins): analisar visitas `utm_source=pinterest` e cliques no GoatCounter, e criar novas variações dos pins que funcionarem
+- [U] Criar a conta TikTok "Vale a Pena?" seguindo `marketing/tiktok/CRIAR-CONTA.md` e passar o @ e o ID da Amazon `imsmartins-tt-20`
+- [A] Depois da conta: 5 roteiros sem rosto + imagens, mapear utm_source=tiktok no site
 - [A] Calendário: 3 pins/dia + 1 vídeo/dia por 14 dias (depois que os perfis existirem)
 
 ## Operação

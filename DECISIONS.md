@@ -24,3 +24,10 @@
 - **Depois:** 30 vendas acumuladas e então 100. A próxima meta só é definida depois de bater a anterior, com base na conversão real observada.
 - **Premissas:** site novo, sem autoridade no Google (tráfego orgânico relevante leva de 2 a 4 meses), conta nova no Pinterest e orçamento R$ 0. Para 10 vendas estimamos de 150 a 300 cliques na Amazon, ou seja, de 1.500 a 3.000 visitas (não verificado; revisar com dados reais em 15/12 e 15/01).
 - **Risco:** a Amazon Associados costuma exigir vendas qualificadas nos primeiros 180 dias para manter a conta. Conferir a regra exata no painel/termos.
+
+## 2026-12-08 — TikTok "Vale a Pena?" (multiproduto, sem rosto)
+- Escolhas do usuário: nome na linha "Vale a Pena?", que serve para Kindle e outros produtos, e vídeos sem rosto (tela, mãos, texto e narração).
+- O link clicável na bio só é liberado com 1.000 seguidores ou numa conta comercial verificada, que exige CNPJ. Até lá, o endereço do site vai no vídeo e num comentário fixado. Por isso, o TikTok é um canal de construção de audiência, e a conversão direta no começo deve ser baixa.
+- Conta pessoal por enquanto: acesso a todas as músicas e caminho para o TikTok Shop afiliado (cerca de 1.000 seguidores e 18 anos ou mais; as fontes divergem). Isso abre os "outros produtos".
+- Atribuição: ID de rastreamento separado na Amazon (sugestão: `imsmartins-tt-20`), mapeado para `utm_source=tiktok`.
+- Roteiro de criação: `marketing/tiktok/CRIAR-CONTA.md`. Avatar: `marketing/tiktok/avatar.png`.
