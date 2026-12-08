@@ -12,7 +12,7 @@ Atualizado: 2026-12-08 (sessão 1, após a publicação)
 | A. Descobrir | ✅ Concluída | Comparativo com ≥15 oportunidades em `research/market-analysis.md` (17 oportunidades) |
 | B. Decidir | ✅ Concluída | Produto principal e 2 reservas com pontuação em `research/product-scoring.md` |
 | C. Habilitar | ✅ Conta Amazon Associados criada; tag `imsmartins-20` (2026-12-08). Faltam 3 vendas em 180 dias para a aprovação definitiva | Conta no Amazon Associados aprovada e tag `xxx-20` em mãos |
-| D. Construir | ✅ Concluída | Site com 14 páginas, quiz e rastreamento de cliques; 15 testes passando no CI |
+| D. Construir | ✅ Concluída | Site com 17 páginas, quiz e rastreamento de cliques; 15 testes passando no CI |
 | E. Publicar | 🟡 Parcial | Site no ar desde 2026-12-08 (as 9 páginas retornam 200; quiz verificado ao vivo). Tag ativa. **Falta: verificação no Search Console** (a propriedade foi criada com a URL errada; ver BLOCKERS #7) |
 | F. Adquirir | 🟡 6 pins agendados (08 a 13/12); Google indexando | Primeiras visitas orgânicas registradas no GoatCounter/Search Console |
 | G. Converter | ⏳ | ≥1 clique registrado para a Amazon |
