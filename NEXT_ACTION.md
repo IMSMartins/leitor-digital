@@ -6,7 +6,7 @@ Regras de idempotência: antes de publicar qualquer coisa, conferir em PROJECT_S
 **Próxima ação (atual, 2026-12-08):** os 6 pins estão agendados (08 a 13/12, 20:00). Não agendar de novo.
 1. A partir de 2026-12-11: conferir o status do sitemap no Search Console.
 2. Em 2026-12-15: ler no GoatCounter as visitas com utm_content=pin* e os cliques clique/*, e no painel de Associados os cliques do ID imsmartins-pin-20. Criar variações dos 2 pins com mais cliques.
-3. Escrever conteúdo novo (Kindle vs celular/tablet, guia do Scribe) e conferir o nome "Kindle+" do KU.
+3. ✅ Feito em 2026-12-08: páginas Kindle × celular/tablet e Scribe publicadas, KU renomeado para Kindle+. Próximo: pins para essas 2 páginas (depois da leitura de 15/12) e pedir indexação delas no Search Console.
 
 **Site publicado em 2026-12-08** (https://imsmartins.github.io/leitor-digital/), sem tag de afiliado.
 

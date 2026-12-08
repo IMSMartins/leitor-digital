@@ -15,12 +15,12 @@ Legenda: [U] depende do usuário · [A] o agente executa · ✅ feito
 - ✅ Quiz interativo
 - ✅ Kindle × Paperwhite · Colorsoft vale a pena · Kindle para PDF · Kindle de presente
 - ✅ Sobre/metodologia · Divulgação · Privacidade (LGPD)
-- ✅ Kindle Unlimited vale a pena? (R$ 24,90 em 2 fontes; página oficial inacessível sem login; nome "Kindle+" visto em só 1 fonte)
+- ✅ Kindle Unlimited vale a pena? (R$ 24,90 em 2 fontes; página oficial inacessível sem login; nome "Kindle+" confirmado em 4 fontes em 2026-12-08: renomeado em 22/10/2026, página atualizada)
 - [ ] Capas por modelo 2026 (verificar compatibilidade)
 - ✅ Como enviar PDF/EPUB ao Kindle
 - ✅ Paperwhite Signature vale a pena?
-- [ ] Kindle × celular/tablet para ler
-- [ ] Kindle Scribe: guia próprio (verificar specs 2026 em 2 fontes)
+- ✅ Kindle × celular/tablet para ler (/kindle-ou-celular-tablet/, 2026-12-08)
+- ✅ Kindle Scribe: guia próprio (/kindle-scribe-vale-a-pena/, 3 versões e preços confirmados em TechTudo e CartaCapital, 2026-12-08)
 - [ ] Reverificar a página oficial do Kindle Unlimited (nome/preço) quando acessível
 - [ ] Imagens OG/pins 1000×1500
 
