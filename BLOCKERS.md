@@ -31,7 +31,7 @@
 
 6. **(Opcional) Redes sociais**: perfis no Pinterest e no TikTok só podem ser criados e conectados por você.
 
-7. 🟡 **Google Search Console**: propriedade correta criada; meta tag `NG8ePO_…` publicada em 2026-12-08. Falta o usuário clicar em VERIFICAR e enviar o sitemap. (Histórico: a primeira propriedade foi criada com a URL errada.) Remover essa propriedade e criar uma de prefixo de URL para `https://imsmartins.github.io/leitor-digital/`, depois verificar por Tag HTML. Se o código mudar, enviá-lo.
+7. ✅ **Google Search Console**: propriedade correta criada; meta tag `NG8ePO_…` publicada em 2026-12-08. ✅ Verificada; sitemap enviado em 2026-12-08 (status inicial "Não foi possível buscar", que é normal logo após o envio; o sitemap foi validado: 200, XML ok, 12 URLs). Indexação solicitada para 4 páginas (/, quiz, Kindle×Paperwhite, presente). Reconferir o status do sitemap a partir de 2026-12-11. (Histórico: a primeira propriedade foi criada com a URL errada.) Remover essa propriedade e criar uma de prefixo de URL para `https://imsmartins.github.io/leitor-digital/`, depois verificar por Tag HTML. Se o código mudar, enviá-lo.
    ~~antes:~~
    - AÇÃO: em https://search.google.com/search-console, adicionar a propriedade de prefixo de URL `https://imsmartins.github.io/leitor-digital/`. Escolher a verificação por **tag HTML** e me enviar o código `content="..."`.
    - MOTIVO: só o proprietário pode verificar o site no Google com a conta dele.
