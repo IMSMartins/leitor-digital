@@ -106,3 +106,12 @@ test('sem depoimentos, notas ou escassez inventados', () => {
     }
   }
 });
+
+test('--allow-untagged publica sem tag, mas ainda exige siteUrl e contato', () => {
+  const env = { ...process.env, AMAZON_TAG: '', SITE_URL: SITE, CONTACT: 'https://exemplo.com/contato' };
+  execFileSync(process.execPath, ['build.mjs', '--prod', '--allow-untagged'], { cwd: root, env, stdio: 'pipe' });
+  const h = readFileSync(join(dist, 'sobre', 'index.html'), 'utf8');
+  assert.match(h, /<a href="https:\/\/exemplo.com\/contato" rel="noopener">exemplo.com\/contato<\/a>/);
+  assert.throws(() => execFileSync(process.execPath, ['build.mjs', '--prod', '--allow-untagged'],
+    { cwd: root, env: { ...env, CONTACT: '' }, stdio: 'pipe' }));
+});

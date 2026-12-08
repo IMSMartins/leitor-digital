@@ -24,7 +24,8 @@ jobs:
           node-version: 22
       - run: npm test
         working-directory: site
-      - run: node build.mjs --prod
+      # Sem AMAZON_TAG o site publica com links sem tag (antes da aprovação da afiliação)
+      - run: node build.mjs --prod ${{ vars.AMAZON_TAG == '' && '--allow-untagged' || '' }}
         working-directory: site
         env:
           AMAZON_TAG: ${{ vars.AMAZON_TAG }}

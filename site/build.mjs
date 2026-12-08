@@ -1,12 +1,14 @@
 // Gerador estático sem dependências: src/pages/*.html -> dist/
 // Uso: node build.mjs            (dev: aceita tag de afiliado vazia)
-//      node build.mjs --prod     (falha se faltar tag ou siteUrl)
+//      node build.mjs --prod     (falha se faltar tag, siteUrl ou contact)
+//      node build.mjs --prod --allow-untagged   (publica antes da afiliação: links sem tag, com aviso)
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const prod = process.argv.includes('--prod');
+const allowUntagged = process.argv.includes('--allow-untagged');
 const cfg = JSON.parse(readFileSync(join(root, 'config.json'), 'utf8'));
 // Variáveis de ambiente têm prioridade (para CI): AMAZON_TAG, SITE_URL, GOATCOUNTER
 cfg.amazonTag = process.env.AMAZON_TAG ?? cfg.amazonTag;
@@ -14,7 +16,7 @@ cfg.siteUrl = (process.env.SITE_URL ?? cfg.siteUrl).replace(/\/$/, '');
 cfg.goatcounter = process.env.GOATCOUNTER ?? cfg.goatcounter;
 cfg.contact = process.env.CONTACT ?? cfg.contact;
 
-if (prod && (!cfg.amazonTag || !cfg.siteUrl || !cfg.contact)) {
+if (prod && ((!cfg.amazonTag && !allowUntagged) || !cfg.siteUrl || !cfg.contact)) {
   console.error('ERRO: build --prod exige amazonTag, siteUrl e contact em config.json (ou AMAZON_TAG / SITE_URL).');
   process.exit(1);
 }
@@ -60,7 +62,10 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort
   const path = slug ? `/${slug}/` : '/';
   const canonical = cfg.siteUrl + path;
   let html = body.replace(/\{\{amz:([^}]+)\}\}/g, (_, q) => esc(amazonUrl(q.trim(), cfg.amazonTag)));
-  html = html.replaceAll('{{contact}}', esc(cfg.contact || '[contato a definir]'));
+  const contactHtml = /^https?:\/\//.test(cfg.contact || '')
+    ? `<a href="${esc(cfg.contact)}" rel="noopener">${esc(cfg.contact.replace(/^https?:\/\//, ''))}</a>`
+    : esc(cfg.contact || '[contato a definir]');
+  html = html.replaceAll('{{contact}}', contactHtml);
   const page = layout
     .replaceAll('{{title}}', esc(meta.title || cfg.siteName))
     .replaceAll('{{description}}', esc(meta.description || ''))
