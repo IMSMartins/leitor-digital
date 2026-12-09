@@ -31,3 +31,9 @@
 - Conta pessoal por enquanto: acesso a todas as músicas e caminho para o TikTok Shop afiliado (cerca de 1.000 seguidores e 18 anos ou mais; as fontes divergem). Isso abre os "outros produtos".
 - Atribuição: ID de rastreamento separado na Amazon (sugestão: `imsmartins-tt-20`), mapeado para `utm_source=tiktok`.
 - Roteiro de criação: `marketing/tiktok/CRIAR-CONTA.md`. Avatar: `marketing/tiktok/avatar.png`.
+
+## 2026-12-09 — YouTube Shorts no canal @dica.achadoscasa (compartilhado com o Ventilador)
+- Escolha do usuário: usar o canal que já existe, em vez de criar um canal novo.
+- Horário: Kindle às 12:00 e Ventilador às 19:00, um Short de cada por dia, no máximo.
+- Gerador adaptado do projeto Ventilador: `marketing/shorts/shorts.mjs`, com a voz pt-BR do Windows e as cores do Leitor Digital. Os vídeos ficam fora do Git (`marketing/shorts/out/`, regeneráveis).
+- O link clicável fica no perfil do canal (utm_source=youtube). Para atribuir as vendas, criar o ID `imsmartins-yt-20` e mapeá-lo em TAGS_BY_SOURCE.

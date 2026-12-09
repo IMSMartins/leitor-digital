@@ -1,0 +1,93 @@
+// Gera os Shorts (1080x1920, WebM com narração) sem ffmpeg:
+// 1) narração por cena com a voz pt-BR do Windows (scripts/tts.ps1)
+// 2) Edge headless desenha as cenas num canvas e grava canvas + áudio com MediaRecorder
+// 3) o vídeo é enviado para este servidor local e salvo em social/shorts/<id>.webm
+// Uso: node marketing/shorts/shorts.mjs [id ...]  (adaptado do projeto ventilador)
+import { createServer } from 'node:http';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { execFileSync, spawn } from 'node:child_process';
+import { tmpdir } from 'node:os';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const outDir = join(here, 'out');
+const audioDir = join(outDir, 'audio');
+const only = process.argv.slice(2);
+const shorts = JSON.parse(readFileSync(join(here, 'shorts.json'), 'utf8')).filter((s) => !only.length || only.includes(s.id));
+mkdirSync(audioDir, { recursive: true });
+
+execFileSync('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', join(here, 'tts.ps1'), '-Json', join(here, 'shorts.json'), '-Out', audioDir, '-Only', only.join(',')], { stdio: 'inherit' });
+
+const page = `<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#000">
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const shorts = ${JSON.stringify(shorts.map((s) => ({ id: s.id, scenes: s.scenes.map(({ kicker, text }) => ({ kicker, text })) })))};
+const c = document.getElementById('c'), g = c.getContext('2d');
+function wrap(text, max, font) { g.font = font; const words = text.split(' '); const lines = []; let line = '';
+  for (const w of words) { const t = line ? line + ' ' + w : w; if (g.measureText(t).width > max && line) { lines.push(line); line = w; } else line = t; }
+  lines.push(line); return lines; }
+function draw(sc, idx, total, p) {
+  const gr = g.createLinearGradient(0, 0, 400, 1920); gr.addColorStop(0, '#11806b'); gr.addColorStop(1, '#0a4a3e');
+  g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+  g.fillStyle = 'rgba(255,255,255,.18)'; g.fillRect(90, 260, 900, 10);
+  g.fillStyle = '#e8a317'; g.fillRect(90, 260, 900 * ((idx + p) / total), 10);
+  g.fillStyle = '#ffcf7a'; g.font = '800 52px "Segoe UI", sans-serif'; g.fillText(sc.kicker, 90, 400);
+  const font = '900 104px "Segoe UI", sans-serif'; const lines = wrap(sc.text, 900, font);
+  const y0 = 960 - (lines.length * 124) / 2; g.fillStyle = '#fff'; g.font = font;
+  const a = Math.min(1, p * 6); g.globalAlpha = a; lines.forEach((l, i) => g.fillText(l, 90, y0 + i * 124 + 100)); g.globalAlpha = 1;
+  g.fillStyle = '#ffcf7a'; g.fillRect(90, 1620, 900, 5);
+  g.fillStyle = '#fff'; g.font = '700 54px "Segoe UI", sans-serif'; g.fillText('Guia completo: link no perfil', 90, 1720);
+  g.font = '400 40px "Segoe UI", sans-serif'; g.globalAlpha = .85; g.fillText('@dica.achadoscasa', 90, 1790); g.globalAlpha = 1;
+}
+async function make(s) {
+  const ac = new AudioContext(); await ac.resume();
+  const bufs = [];
+  for (let i = 0; i < s.scenes.length; i++) { const r = await fetch('/audio/' + s.id + '-' + i + '.wav'); bufs.push(await ac.decodeAudioData(await r.arrayBuffer())); }
+  const pad = 0.45; const durs = bufs.map((b) => b.duration + pad); const total = durs.reduce((a, b) => a + b, 0) + 0.6;
+  const dest = ac.createMediaStreamDestination();
+  const stream = new MediaStream([...c.captureStream(30).getVideoTracks(), ...dest.stream.getAudioTracks()]);
+  const rec = new MediaRecorder(stream, { mimeType: 'video/webm;codecs=vp9,opus', videoBitsPerSecond: 1200000, audioBitsPerSecond: 96000 });
+  const chunks = []; rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+  draw(s.scenes[0], 0, s.scenes.length, 0);
+  rec.start(500);
+  const t0 = ac.currentTime + 0.3; let t = t0; const starts = [];
+  bufs.forEach((b, i) => { const src = ac.createBufferSource(); src.buffer = b; src.connect(dest); src.start(t); starts.push(t); t += durs[i]; });
+  await new Promise((res) => { (function frame() {
+    const now = ac.currentTime; let i = starts.findLastIndex((st) => now >= st); if (i < 0) i = 0;
+    const p = Math.min(1, (now - starts[i]) / durs[i]); draw(s.scenes[i], i, s.scenes.length, Math.max(0, p));
+    if (now - t0 >= total) return res(); requestAnimationFrame(frame); })(); });
+  rec.stop(); await new Promise((r) => (rec.onstop = r));
+  await fetch('/save/' + s.id, { method: 'POST', body: new Blob(chunks, { type: 'video/webm' }) });
+  await ac.close();
+}
+(async () => { try { for (const s of shorts) await make(s); await fetch('/done', { method: 'POST' }); }
+  catch (e) { await fetch('/error', { method: 'POST', body: String(e && e.stack || e) }); } })();
+</script></body></html>`;
+
+let finish;
+const done = new Promise((r) => (finish = r));
+const server = createServer((req, res) => {
+  if (req.method === 'GET' && req.url === '/') { res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }); return res.end(page); }
+  if (req.method === 'GET' && req.url.startsWith('/audio/')) {
+    const f = join(audioDir, req.url.slice(7).replace(/[^\w.-]/g, ''));
+    if (!existsSync(f)) { res.writeHead(404); return res.end(); }
+    res.writeHead(200, { 'content-type': 'audio/wav' }); return res.end(readFileSync(f));
+  }
+  const body = []; req.on('data', (d) => body.push(d)); req.on('end', () => {
+    const buf = Buffer.concat(body);
+    if (req.url.startsWith('/save/')) { const id = req.url.slice(6).replace(/[^\w-]/g, ''); writeFileSync(join(outDir, `${id}.webm`), buf); console.log('salvo', id, (buf.length / 1e6).toFixed(1) + ' MB'); }
+    if (req.url === '/error') { console.error('ERRO no navegador:', buf.toString()); finish(1); }
+    if (req.url === '/done') finish(0);
+    res.writeHead(200); res.end('ok');
+  });
+}).listen(0, '127.0.0.1');
+await new Promise((r) => server.once('listening', r));
+const port = server.address().port;
+
+const bin = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Google/Chrome/Application/chrome.exe'].find(existsSync);
+const browser = spawn(bin, ['--headless=new', '--autoplay-policy=no-user-gesture-required', '--no-first-run', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', `--user-data-dir=${join(tmpdir(), 'leitor-shorts')}`, '--window-size=1080,1920', `http://127.0.0.1:${port}/`], { stdio: 'ignore' });
+const timer = setTimeout(() => { console.error('tempo esgotado'); finish(2); }, 10 * 60 * 1000);
+const code = await done;
+clearTimeout(timer); browser.kill(); server.close();
+process.exit(code);

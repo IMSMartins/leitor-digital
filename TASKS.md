@@ -36,7 +36,10 @@ Legenda: [U] depende do usuário · [A] o agente executa · ✅ feito
 - ✅ ID `imsmartins-pin-20` criado e ativo no site para visitas com utm_source=pinterest (verificado ao vivo em 2026-12-08)
 - [A] A partir de 2026-12-15 (7 dias de pins): analisar visitas `utm_source=pinterest` e cliques no GoatCounter, e criar novas variações dos pins que funcionarem
 - [U] Criar a conta TikTok "Vale a Pena?" seguindo `marketing/tiktok/CRIAR-CONTA.md` e passar o @ e o ID da Amazon `imsmartins-tt-20`
-- [A] Depois da conta: 5 roteiros sem rosto + imagens, mapear utm_source=tiktok no site
+- ✅ 5 Shorts do Kindle gerados (2026-12-09): `marketing/shorts/PUBLICAR.md` (10 a 14/12, 12:00, @dica.achadoscasa). Os mesmos vídeos servem para o TikTok
+- [U] Publicar ou agendar os 5 Shorts e adicionar o link "Leitor Digital" no perfil do canal
+- [U] Criar os IDs de rastreamento `imsmartins-yt-20` (YouTube) e `imsmartins-vent-20` (Ventilador) na Amazon
+- [A] Depois da conta TikTok: 5 roteiros sem rosto + imagens, mapear utm_source=tiktok no site
 - [A] Calendário: 3 pins/dia + 1 vídeo/dia por 14 dias (depois que os perfis existirem)
 
 ## Operação

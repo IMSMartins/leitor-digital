@@ -1,3 +1,4 @@
 node_modules/
 site/dist/
 .env
+marketing/shorts/out/
