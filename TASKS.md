@@ -39,7 +39,8 @@ Legenda: [U] depende do usuário · [A] o agente executa · ✅ feito
 - ✅ 5 Shorts do Kindle gerados (2026-12-09): `marketing/shorts/PUBLICAR.md` (10 a 14/12, 12:00, @dica.achadoscasa). Os mesmos vídeos servem para o TikTok
 - ✅ 4 Shorts agendados (10 a 13/12, 12:00) em 09/12; o 5º (kshort-celular) aguarda o limite diário
 - [A] 10/12: enviar o kshort-celular para 14/12 12:00
-- [U] Adicionar o link "Leitor Digital" no perfil do canal e, se quiser mais envios por dia, verificar o canal por telefone
+- ✅ Link "Leitor Digital: guias Kindle" (utm_source=youtube) adicionado ao perfil do @dica.achadoscasa em 09/12, ao lado do Guia Ventilador
+- [U] (Opcional) Verificar o canal por telefone para liberar mais envios por dia
 - [U] Criar os IDs de rastreamento `imsmartins-yt-20` (YouTube) e `imsmartins-vent-20` (Ventilador) na Amazon
 - [A] Depois da conta TikTok: 5 roteiros sem rosto + imagens, mapear utm_source=tiktok no site
 - [A] Calendário: 3 pins/dia + 1 vídeo/dia por 14 dias (depois que os perfis existirem)

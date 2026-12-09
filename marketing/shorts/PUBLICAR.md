@@ -3,7 +3,7 @@
 Vídeos em `marketing/shorts/out/` (1080×1920, WebM, narração com a voz pt-BR do Windows). Para gerar de novo: `node marketing/shorts/shorts.mjs` (roteiros em `shorts.json`).
 O canal é compartilhado com o projeto Ventilador, que publica às 19:00. Os Shorts do Kindle vão às **12:00**, um por dia, para não coincidir.
 
-## 1. Link no perfil do canal (uma vez)
+## 1. Link no perfil do canal (feito em 09/12/2026: "Leitor Digital: guias Kindle")
 Os links na descrição de um Short não são clicáveis; o do perfil é. Em YouTube Studio → Personalização → Informações básicas → Links → Adicionar link:
 - **Título:** Leitor Digital (guias de Kindle)
 - **URL:** https://imsmartins.github.io/leitor-digital/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
