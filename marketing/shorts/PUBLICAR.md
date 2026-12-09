@@ -60,8 +60,8 @@ Guia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/
 ## Registro (não reenviar)
 | Short | Status | Link |
 |---|---|---|
-| kshort-presente | pendente | |
-| kshort-vs-paperwhite | pendente | |
-| kshort-antigo | pendente | |
-| kshort-unlimited | pendente | |
-| kshort-celular | pendente | |
+| kshort-presente | agendado 10/12/2026 12:00 | https://youtube.com/shorts/lCfJnsGRa7Q |
+| kshort-vs-paperwhite | agendado 11/12/2026 12:00 | https://youtube.com/shorts/d9kBCbGlZfw |
+| kshort-antigo | agendado 12/12/2026 12:00 | https://youtube.com/shorts/NoberJdF0iQ |
+| kshort-unlimited | agendado 13/12/2026 12:00 | https://youtube.com/shorts/8tV5M6O-0zs |
+| kshort-celular | pendente: limite diário de envios atingido em 09/12; enviar a partir de 10/12 (ou após a verificação do canal por telefone) para 14/12 12:00 | |
