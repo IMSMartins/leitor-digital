@@ -62,3 +62,64 @@ Ritmo sugerido: **1 a 2 pins por dia**, na ordem abaixo. Não publique todos no 
 - **Descrição:** Quanto custa o Kindle Unlimited no Brasil, quantos livros dá para pegar e quantos você precisa ler por mês para compensar. Confira antes de assinar. #kindleunlimited #ebooks #leitura #dicasdelivros
 - **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-unlimited-vale-a-pena/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin6-unlimited
 - **Texto alternativo:** Resumo do Kindle Unlimited: preço, limite de livros e regras
+
+## 7. pin7-presente-ilustrado.png
+
+- **Pasta:** Presentes para quem ama ler
+- **Título:** Qual Kindle dar de presente no Natal? Escolha pelo perfil de quem vai ganhar
+- **Descrição:** Kindle básico, Paperwhite ou Colorsoft: o modelo certo para cada tipo de leitor, com os preços de lançamento da linha 2026 e o cuidado com o prazo de entrega. *preço de lançamento. #presentedenatal #kindle #natal2026 #presenteparaleitores
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-de-presente/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin7-presente-ilustrado
+- **Texto alternativo:** Ilustração de um leitor digital saindo de uma caixa de presente vermelha, com o guia de qual Kindle dar
+
+## 8. pin8-manga.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** Kindle para mangá e quadrinhos: Paperwhite ou Colorsoft? (2026)
+- **Descrição:** A maioria dos mangás é em preto e branco: para eles, a cor não acrescenta nada. Veja quando o Colorsoft compensa e por que a tela de 7" importa mais que a cor. #manga #quadrinhos #kindle #hq
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-para-manga-e-quadrinhos/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin8-manga
+- **Texto alternativo:** Ilustração de dois leitores digitais lado a lado, um com páginas de mangá em preto e branco e outro com quadrinhos coloridos
+
+## 9. pin9-letra-grande.png
+
+- **Pasta:** Presentes para quem ama ler
+- **Título:** Kindle para pais e avós: letra grande, ajustes e qual modelo dar
+- **Descrição:** No Kindle, a letra aumenta e o texto se reorganiza na página. Veja os ajustes que ajudam quem tem vista cansada e como configurar antes de entregar o presente. #presenteparaavos #kindle #leitura #presentedenatal
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-para-idosos-vista-cansada/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin9-letra-grande
+- **Texto alternativo:** Ilustração de um leitor digital com letras grandes na tela e um par de óculos ao lado
+
+## 10. pin10-celular.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** Kindle ou celular? Quando vale comprar um leitor digital
+- **Descrição:** O app do Kindle é grátis e lê os mesmos livros. Veja o que um leitor de tinta eletrônica faz de diferente, quando o tablet é melhor e quando não vale comprar nada. #kindle #leitura #livros #dicasdeleitura
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-ou-celular-tablet/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin10-celular
+- **Texto alternativo:** Ilustração de um celular cheio de notificações ao lado de um leitor digital de tinta eletrônica
+
+## 11. pin11-kindle-antigo.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** Kindle antigo sem acesso à loja: veja se o seu modelo foi afetado (2026)
+- **Descrição:** Desde 20/05/2026, Kindles lançados até 2012 não acessam mais a Kindle Store. Como descobrir o modelo do seu, o que continua funcionando e quando vale trocar. #kindle #amazon #ebook #leitura
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-antigo-parou-loja/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin11-kindle-antigo
+- **Texto alternativo:** Ilustração de um leitor digital antigo com teclado físico mostrando o aviso Loja indisponível
+
+## 12. pin12-scribe.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** Kindle Scribe vale a pena? As 3 versões no Brasil e para quem compensa
+- **Descrição:** O Scribe é o Kindle de 11" com caneta, feito para PDF, estudo e anotações. Veja a diferença entre as 3 versões vendidas no Brasil. *preços de lançamento. #kindlescribe #estudos #concursos #kindle
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-scribe-vale-a-pena/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin12-scribe
+- **Texto alternativo:** Ilustração de um leitor digital grande com anotações à mão e uma caneta ao lado
+
+## Registro de agendamento (pins ilustrados, conta imsmartins0725)
+
+| Pin | Pasta | Agendado |
+|---|---|---|
+| pin7-presente-ilustrado | Presentes para quem ama ler | 14/12/2026 20:00 |
+| pin8-manga | Kindle e leitura digital | 15/12/2026 20:00 |
+| pin9-letra-grande | Presentes para quem ama ler | 16/12/2026 20:00 |
+| pin10-celular | Kindle e leitura digital | 17/12/2026 20:00 |
+| pin11-kindle-antigo | Kindle e leitura digital | 18/12/2026 20:00 |
+| pin12-scribe | Kindle e leitura digital | 19/12/2026 20:00 |
+
+Ilustrações próprias (`marketing/illustrations.mjs`), sem foto, logotipo ou arte da Amazon, com o rótulo "imagem ilustrativa". O rótulo "modificado por IA" ficou desligado, como nos pins anteriores, porque os desenhos são vetoriais feitos por código, não por IA geradora de imagens.

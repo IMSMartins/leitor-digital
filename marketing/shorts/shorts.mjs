@@ -9,6 +9,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync, spawn } from 'node:child_process';
 import { tmpdir } from 'node:os';
+import { scenes as ART, ILLUSTRATION_LABEL } from '../illustrations.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const outDir = join(here, 'out');
@@ -22,7 +23,10 @@ execFileSync('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File',
 const page = `<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#000">
 <canvas id="c" width="1080" height="1920"></canvas>
 <script>
-const shorts = ${JSON.stringify(shorts.map((s) => ({ id: s.id, scenes: s.scenes.map(({ kicker, text }) => ({ kicker, text })) })))};
+const shorts = ${JSON.stringify(shorts.map((s) => ({ id: s.id, scenes: s.scenes.map(({ kicker, text, art }) => ({ kicker, text, art })) })))};
+const ARTSVG = ${JSON.stringify(Object.fromEntries(Object.entries(ART).map(([k, f]) => [k, f()])))};
+const IMG = {};
+const artReady = Promise.all(Object.entries(ARTSVG).map(([k, svg]) => new Promise((res) => { const im = new Image(); im.onload = res; im.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg); IMG[k] = im; })));
 const c = document.getElementById('c'), g = c.getContext('2d');
 function wrap(text, max, font) { g.font = font; const words = text.split(' '); const lines = []; let line = '';
   for (const w of words) { const t = line ? line + ' ' + w : w; if (g.measureText(t).width > max && line) { lines.push(line); line = w; } else line = t; }
@@ -33,9 +37,12 @@ function draw(sc, idx, total, p) {
   g.fillStyle = 'rgba(255,255,255,.18)'; g.fillRect(90, 260, 900, 10);
   g.fillStyle = '#e8a317'; g.fillRect(90, 260, 900 * ((idx + p) / total), 10);
   g.fillStyle = '#ffcf7a'; g.font = '800 52px "Segoe UI", sans-serif'; g.fillText(sc.kicker, 90, 400);
-  const font = '900 104px "Segoe UI", sans-serif'; const lines = wrap(sc.text, 900, font);
-  const y0 = 960 - (lines.length * 124) / 2; g.fillStyle = '#fff'; g.font = font;
-  const a = Math.min(1, p * 6); g.globalAlpha = a; lines.forEach((l, i) => g.fillText(l, 90, y0 + i * 124 + 100)); g.globalAlpha = 1;
+  const art = sc.art && IMG[sc.art];
+  if (art) { g.fillStyle = "rgba(255,255,255,.10)"; g.beginPath(); g.roundRect(70, 450, 940, 660, 36); g.fill(); g.drawImage(art, 90, 460, 900, 643); g.fillStyle = "rgba(255,255,255,.7)"; g.font = "400 28px Segoe UI, sans-serif"; g.textAlign = "right"; g.fillText("${ILLUSTRATION_LABEL}", 990, 1095); g.textAlign = "left"; }
+  const fs_ = art ? 88 : 104, lh = art ? 104 : 124;
+  const font = "900 " + fs_ + "px Segoe UI, sans-serif"; const lines = wrap(sc.text, 900, font);
+  const y0 = (art ? 1370 : 960) - (lines.length * lh) / 2; g.fillStyle = '#fff'; g.font = font;
+  const a = Math.min(1, p * 6); g.globalAlpha = a; lines.forEach((l, i) => g.fillText(l, 90, y0 + i * lh + lh * 0.8)); g.globalAlpha = 1;
   g.fillStyle = '#ffcf7a'; g.fillRect(90, 1620, 900, 5);
   g.fillStyle = '#fff'; g.font = '700 54px "Segoe UI", sans-serif'; g.fillText('Guia completo: link no perfil', 90, 1720);
   g.font = '400 40px "Segoe UI", sans-serif'; g.globalAlpha = .85; g.fillText('@dica.achadoscasa', 90, 1790); g.globalAlpha = 1;
@@ -61,7 +68,7 @@ async function make(s) {
   await fetch('/save/' + s.id, { method: 'POST', body: new Blob(chunks, { type: 'video/webm' }) });
   await ac.close();
 }
-(async () => { try { for (const s of shorts) await make(s); await fetch('/done', { method: 'POST' }); }
+(async () => { try { await artReady; for (const s of shorts) await make(s); await fetch('/done', { method: 'POST' }); }
   catch (e) { await fetch('/error', { method: 'POST', body: String(e && e.stack || e) }); } })();
 </script></body></html>`;
 

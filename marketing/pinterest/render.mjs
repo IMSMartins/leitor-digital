@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { scenes, ILLUSTRATION_LABEL } from '../illustrations.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://imsmartins.github.io/leitor-digital';
@@ -25,6 +26,7 @@ export const pinUrl = (p) =>
   `${SITE}${p.path}?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=${p.id}`;
 
 function html(p) {
+  if (p.scene) return illustrated(p);
   const t = THEMES[p.theme];
   return `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>
 *{box-sizing:border-box;margin:0}
@@ -54,6 +56,36 @@ ${p.note ? `<p class="note">${esc(p.note)}</p>` : ''}
 <div class="spacer"></div>
 <div class="cta">${esc(p.cta)} →</div>
 <div class="foot"><span>Leitor Digital</span><span>guia independente</span></div>
+</body></html>`;
+}
+
+// Layout ilustrado: desenho grande no topo, título, 3 itens curtos e chamada.
+function illustrated(p) {
+  const t = THEMES[p.theme];
+  return `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1000px;height:1500px;overflow:hidden}
+body{background:${t.bg};color:${t.fg};font-family:"Segoe UI",system-ui,sans-serif;padding:64px 76px;display:flex;flex-direction:column}
+.kicker{display:inline-block;align-self:flex-start;background:${t.accent};color:${t.bg};font-weight:800;font-size:32px;letter-spacing:.06em;text-transform:uppercase;padding:10px 22px;border-radius:12px}
+.art{position:relative;margin:26px -36px 10px;height:600px;border-radius:30px;background:${t.card};display:flex;justify-content:center}
+.art small{position:absolute;right:22px;bottom:14px;font-size:20px;opacity:.7}
+h1{font-size:${p.headline.length > 30 ? 80 : 92}px;line-height:1.03;font-weight:900;margin:18px 0 26px;letter-spacing:-.02em}
+ul{list-style:none;display:flex;flex-direction:column;gap:16px}
+li{font-size:38px;line-height:1.2;font-weight:600;padding-left:44px;position:relative}
+li:before{content:"";position:absolute;left:0;top:14px;width:22px;height:22px;border-radius:50%;background:${t.accent}}
+.note{font-size:24px;opacity:.75;margin-top:18px}
+.spacer{flex:1}
+.cta{background:${t.accent};color:${t.bg};font-size:44px;font-weight:900;text-align:center;padding:28px;border-radius:20px}
+.foot{margin-top:22px;display:flex;justify-content:space-between;font-size:26px;opacity:.85;font-weight:600}
+</style></head><body>
+<span class="kicker">${esc(p.kicker)}</span>
+<div class="art">${scenes[p.scene]()}<small>${ILLUSTRATION_LABEL}</small></div>
+<h1>${esc(p.headline)}</h1>
+<ul>${p.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>
+${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}
+<div class="spacer"></div>
+<div class="cta">${esc(p.cta)} →</div>
+<div class="foot"><span>Leitor Digital</span><span>guia independente · links de afiliado</span></div>
 </body></html>`;
 }
 

@@ -140,27 +140,108 @@
       {
         "kicker": "KINDLE OU CELULAR?",
         "text": "O app do Kindle é grátis no celular",
-        "say": "Precisa mesmo de um Kindle? O app do Kindle é grátis no celular e lê os mesmos livros."
+        "say": "Precisa mesmo de um Kindle? O app do Kindle é grátis no celular e lê os mesmos livros.",
+        "art": "celular"
       },
       {
         "kicker": "O QUE MUDA",
         "text": "Tela de tinta eletrônica e bateria de semanas",
-        "say": "O que muda no Kindle: tela de tinta eletrônica, que dá para ler no sol, e bateria que dura semanas."
+        "say": "O que muda no Kindle: tela de tinta eletrônica, que dá para ler no sol, e bateria que dura semanas.",
+        "art": "celular"
       },
       {
         "kicker": "E MAIS",
         "text": "Nenhuma notificação para te distrair",
-        "say": "E nenhuma notificação para te distrair no meio do capítulo."
+        "say": "E nenhuma notificação para te distrair no meio do capítulo.",
+        "art": "celular"
       },
       {
         "kicker": "TESTE GRÁTIS",
         "text": "Leia um livro inteiro no app primeiro",
-        "say": "Faça um teste que não custa nada: leia um livro inteiro no app do celular."
+        "say": "Faça um teste que não custa nada: leia um livro inteiro no app do celular.",
+        "art": "celular"
       },
       {
         "kicker": "RESULTADO",
         "text": "Terminou e o celular incomodou? Hora do Kindle.",
-        "say": "Se você terminou e o celular incomodou, o Kindle vai fazer diferença. Guia completo no link do perfil."
+        "say": "Se você terminou e o celular incomodou, o Kindle vai fazer diferença. Guia completo no link do perfil.",
+        "art": "celular"
+      }
+    ]
+  },
+  {
+    "id": "kshort-manga",
+    "title": "Kindle para mangá: precisa de tela colorida? #shorts",
+    "page": "/kindle-para-manga-e-quadrinhos/",
+    "description": "A maioria dos mangás é em preto e branco. O que importa mais que a cor é o tamanho da tela. Preços de lançamento da linha 2026.\n\nGuia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/leitor-digital/kindle-para-manga-e-quadrinhos. O site contém links de afiliado.\n\n#manga #kindle #quadrinhos",
+    "scenes": [
+      {
+        "kicker": "MANGÁ NO KINDLE",
+        "text": "Precisa de tela colorida para ler mangá?",
+        "say": "Vai ler mangá no Kindle? Precisa mesmo de tela colorida?",
+        "art": "manga"
+      },
+      {
+        "kicker": "PRETO E BRANCO",
+        "text": "A maioria dos mangás não tem cor",
+        "say": "A maioria dos mangás é em preto e branco. Para eles, a cor não acrescenta nada.",
+        "art": "manga"
+      },
+      {
+        "kicker": "O QUE IMPORTA",
+        "text": "Em 6\", os balões ficam pequenos",
+        "say": "O que faz diferença é o tamanho da tela. Em seis polegadas, os balões ficam pequenos.",
+        "art": "manga"
+      },
+      {
+        "kicker": "MANGÁ P&B",
+        "text": "Paperwhite: 7\" e R$ 1.149 no lançamento",
+        "say": "Para mangá em preto e branco, o Paperwhite tem tela de sete polegadas e foi lançado por mil cento e quarenta e nove reais.",
+        "art": "manga"
+      },
+      {
+        "kicker": "HQ COLORIDA",
+        "text": "Colorsoft: R$ 1.499 no lançamento",
+        "say": "Para quadrinhos coloridos, o Colorsoft, lançado por mil quatrocentos e noventa e nove reais. Guia completo no link do perfil.",
+        "art": "manga"
+      }
+    ]
+  },
+  {
+    "id": "kshort-letra-grande",
+    "title": "Kindle para pais e avós: letra grande sem zoom #shorts",
+    "page": "/kindle-para-idosos-vista-cansada/",
+    "description": "No Kindle, a letra aumenta e o texto se reorganiza na página. Os ajustes que ajudam e como configurar antes de dar de presente.\n\nGuia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/leitor-digital/kindle-para-idosos-vista-cansada. O site contém links de afiliado.\n\n#kindle #presentedenatal #leitura",
+    "scenes": [
+      {
+        "kicker": "PRESENTE PARA PAIS E AVÓS",
+        "text": "Kindle com letra grande: como funciona",
+        "say": "Pensando em dar um Kindle para seus pais ou avós? A maior vantagem é a letra.",
+        "art": "letra"
+      },
+      {
+        "kicker": "LETRA DO TAMANHO CERTO",
+        "text": "A letra aumenta e o texto se reorganiza",
+        "say": "No Kindle, você aumenta a letra e o texto se reorganiza na página, sem precisar de zoom.",
+        "art": "letra"
+      },
+      {
+        "kicker": "MAIS AJUSTES",
+        "text": "Fonte, margem e espaçamento também mudam",
+        "say": "Dá para trocar a fonte, a margem e o espaçamento. Uma fonte mais grossa ajuda bastante.",
+        "art": "letra"
+      },
+      {
+        "kicker": "ANTES DE ENTREGAR",
+        "text": "Configure, aumente a letra e baixe 2 livros",
+        "say": "Antes de entregar, registre na conta da pessoa, aumente a letra e baixe dois ou três livros que ela já queira ler.",
+        "art": "presente"
+      },
+      {
+        "kicker": "QUAL MODELO",
+        "text": "Paperwhite: tela de 7\", cabe mais texto",
+        "say": "O Paperwhite tem tela de sete polegadas: com letra grande, cabe mais texto por página. Guia completo no link do perfil.",
+        "art": "letra"
       }
     ]
   }

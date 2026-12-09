@@ -38,7 +38,8 @@ Legenda: [U] depende do usuário · [A] o agente executa · ✅ feito
 - [U] Criar a conta TikTok "Vale a Pena?" seguindo `marketing/tiktok/CRIAR-CONTA.md` e passar o @ (o ID `imsmartins-tt-20` já está ligado ao site)
 - ✅ 5 Shorts do Kindle gerados (2026-12-09): `marketing/shorts/PUBLICAR.md` (10 a 14/12, 12:00, @dica.achadoscasa). Os mesmos vídeos servem para o TikTok
 - ✅ 4 Shorts agendados (10 a 13/12, 12:00) em 09/12; o 5º (kshort-celular) aguarda o limite diário
-- [A] 10/12: enviar o kshort-celular para 14/12 12:00
+- ✅ 09/12: 6 pins ilustrados agendados no Pinterest (14 a 19/12, 20:00)
+- [A] 10/12 (após o limite diário do YouTube): enviar kshort-celular → 14/12, kshort-manga → 15/12, kshort-letra-grande → 16/12, todos às 12:00 (Shorts ilustrados, já gerados em marketing/shorts/out/)
 - ✅ Link "Leitor Digital: guias Kindle" (utm_source=youtube) adicionado ao perfil do @dica.achadoscasa em 09/12, ao lado do Guia Ventilador
 - [U] (Opcional) Verificar o canal por telefone para liberar mais envios por dia
 - ✅ 09/12: IDs criados; TAGS_BY_SOURCE = pinterest→pin-20, youtube→yt-20, tiktok→tt-20 (conferido no site publicado)

@@ -4,7 +4,12 @@
     "theme": "teal",
     "kicker": "Guia 2026",
     "headline": "Qual Kindle comprar?",
-    "items": ["Kindle: o mais barato, para ler em casa", "Paperwhite: resiste à água, bateria maior", "Colorsoft: tela colorida para HQ e mangá", "Scribe: PDFs e anotações com caneta"],
+    "items": [
+      "Kindle: o mais barato, para ler em casa",
+      "Paperwhite: resiste à água, bateria maior",
+      "Colorsoft: tela colorida para HQ e mangá",
+      "Scribe: PDFs e anotações com caneta"
+    ],
     "cta": "Compare os modelos novos",
     "path": "/",
     "board": "Kindle e leitura digital",
@@ -17,7 +22,12 @@
     "theme": "cream",
     "kicker": "Comparativo",
     "headline": "Kindle ou Paperwhite?",
-    "items": ["Tela: 6\" × 7\"", "Água: não × sim", "Bateria: até 6 × até 12 semanas*", "Lançamento: R$ 899 × R$ 1.149"],
+    "items": [
+      "Tela: 6\" × 7\"",
+      "Água: não × sim",
+      "Bateria: até 6 × até 12 semanas*",
+      "Lançamento: R$ 899 × R$ 1.149"
+    ],
     "cta": "Vale pagar a diferença?",
     "note": "*dados declarados pela Amazon",
     "path": "/kindle-vs-kindle-paperwhite/",
@@ -31,7 +41,12 @@
     "theme": "red",
     "kicker": "Natal 2026",
     "headline": "Kindle de presente: qual escolher?",
-    "items": ["Lê pouco → Kindle básico", "Lê muito, até na praia → Paperwhite", "Ama HQ e mangá → Colorsoft", "Confira o prazo de entrega!"],
+    "items": [
+      "Lê pouco → Kindle básico",
+      "Lê muito, até na praia → Paperwhite",
+      "Ama HQ e mangá → Colorsoft",
+      "Confira o prazo de entrega!"
+    ],
     "cta": "Guia de presente completo",
     "path": "/kindle-de-presente/",
     "board": "Presentes para quem ama ler",
@@ -44,7 +59,12 @@
     "theme": "navy",
     "kicker": "Estudos",
     "headline": "Kindle para estudar: funciona com PDF?",
-    "items": ["Livros digitais: ótimo em qualquer modelo", "PDF A4 em tela de 6–7\": fica pequeno", "Anotar à mão: só no Scribe", "Envie PDF por e-mail ou app"],
+    "items": [
+      "Livros digitais: ótimo em qualquer modelo",
+      "PDF A4 em tela de 6–7\": fica pequeno",
+      "Anotar à mão: só no Scribe",
+      "Envie PDF por e-mail ou app"
+    ],
     "cta": "Veja qual modelo serve",
     "path": "/kindle-para-estudar-pdf/",
     "board": "Kindle e leitura digital",
@@ -57,7 +77,12 @@
     "theme": "yellow",
     "kicker": "Quiz",
     "headline": "Descubra seu Kindle em 4 perguntas",
-    "items": ["O que você lê?", "Onde você lê?", "Quanto quer investir?", "Lê à noite?"],
+    "items": [
+      "O que você lê?",
+      "Onde você lê?",
+      "Quanto quer investir?",
+      "Lê à noite?"
+    ],
     "cta": "Fazer o quiz grátis",
     "path": "/qual-kindle-comprar/",
     "board": "Kindle e leitura digital",
@@ -70,12 +95,127 @@
     "theme": "teal",
     "kicker": "Assinatura",
     "headline": "Kindle Unlimited vale a pena?",
-    "items": ["R$ 24,90 por mês", "Até 20 livros ao mesmo tempo", "Não precisa ter Kindle", "Cancele quando quiser"],
+    "items": [
+      "R$ 24,90 por mês",
+      "Até 20 livros ao mesmo tempo",
+      "Não precisa ter Kindle",
+      "Cancele quando quiser"
+    ],
     "cta": "Faça a conta antes de assinar",
     "path": "/kindle-unlimited-vale-a-pena/",
     "board": "Kindle e leitura digital",
     "title": "Kindle Unlimited vale a pena em 2026? Preço e a conta que importa",
     "description": "Quanto custa o Kindle Unlimited no Brasil, quantos livros dá para pegar e quantos você precisa ler por mês para compensar. Confira antes de assinar. #kindleunlimited #ebooks #leitura #dicasdelivros",
     "alt": "Resumo do Kindle Unlimited: preço, limite de livros e regras"
+  },
+  {
+    "id": "pin7-presente-ilustrado",
+    "theme": "red",
+    "scene": "presente",
+    "kicker": "Natal 2026",
+    "headline": "Qual Kindle dar de presente?",
+    "items": [
+      "Lê pouco: Kindle básico (R$ 899*)",
+      "Lê na praia ou na banheira: Paperwhite",
+      "Ama HQ colorida: Colorsoft"
+    ],
+    "cta": "Escolha pelo perfil",
+    "path": "/kindle-de-presente/",
+    "board": "Presentes para quem ama ler",
+    "title": "Qual Kindle dar de presente no Natal? Escolha pelo perfil de quem vai ganhar",
+    "description": "Kindle básico, Paperwhite ou Colorsoft: o modelo certo para cada tipo de leitor, com os preços de lançamento da linha 2026 e o cuidado com o prazo de entrega. *preço de lançamento. #presentedenatal #kindle #natal2026 #presenteparaleitores",
+    "alt": "Ilustração de um leitor digital saindo de uma caixa de presente vermelha, com o guia de qual Kindle dar",
+    "note": "*preço de lançamento na tabela da Amazon; confira o preço atual"
+  },
+  {
+    "id": "pin8-manga",
+    "theme": "navy",
+    "scene": "manga",
+    "kicker": "Mangá e HQ",
+    "headline": "Kindle para mangá: precisa de cor?",
+    "items": [
+      "Mangá P&B: Paperwhite (7\")",
+      "HQ colorida: Colorsoft",
+      "Tela de 6\": balões ficam pequenos"
+    ],
+    "cta": "Veja qual modelo serve",
+    "path": "/kindle-para-manga-e-quadrinhos/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle para mangá e quadrinhos: Paperwhite ou Colorsoft? (2026)",
+    "description": "A maioria dos mangás é em preto e branco: para eles, a cor não acrescenta nada. Veja quando o Colorsoft compensa e por que a tela de 7\" importa mais que a cor. #manga #quadrinhos #kindle #hq",
+    "alt": "Ilustração de dois leitores digitais lado a lado, um com páginas de mangá em preto e branco e outro com quadrinhos coloridos"
+  },
+  {
+    "id": "pin9-letra-grande",
+    "theme": "cream",
+    "scene": "letra",
+    "kicker": "Presente para pais e avós",
+    "headline": "Kindle com letra grande: como ajustar",
+    "items": [
+      "Aumente a letra sem zoom",
+      "Troque fonte e espaçamento",
+      "Configure antes de dar de presente"
+    ],
+    "cta": "Ajustes e qual modelo dar",
+    "path": "/kindle-para-idosos-vista-cansada/",
+    "board": "Presentes para quem ama ler",
+    "title": "Kindle para pais e avós: letra grande, ajustes e qual modelo dar",
+    "description": "No Kindle, a letra aumenta e o texto se reorganiza na página. Veja os ajustes que ajudam quem tem vista cansada e como configurar antes de entregar o presente. #presenteparaavos #kindle #leitura #presentedenatal",
+    "alt": "Ilustração de um leitor digital com letras grandes na tela e um par de óculos ao lado"
+  },
+  {
+    "id": "pin10-celular",
+    "theme": "teal",
+    "scene": "celular",
+    "kicker": "Antes de comprar",
+    "headline": "Precisa de Kindle ou o celular resolve?",
+    "items": [
+      "Lê pouco: o app grátis basta",
+      "Lê toda semana: o Kindle compensa",
+      "Muito PDF e revista: tablet"
+    ],
+    "cta": "Faça o teste grátis",
+    "path": "/kindle-ou-celular-tablet/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle ou celular? Quando vale comprar um leitor digital",
+    "description": "O app do Kindle é grátis e lê os mesmos livros. Veja o que um leitor de tinta eletrônica faz de diferente, quando o tablet é melhor e quando não vale comprar nada. #kindle #leitura #livros #dicasdeleitura",
+    "alt": "Ilustração de um celular cheio de notificações ao lado de um leitor digital de tinta eletrônica"
+  },
+  {
+    "id": "pin11-kindle-antigo",
+    "theme": "yellow",
+    "scene": "antigo",
+    "kicker": "Mudou em 2026",
+    "headline": "Seu Kindle antigo parou de comprar livros?",
+    "items": [
+      "Modelos até 2012 perderam a loja",
+      "Os livros baixados continuam",
+      "Não resete: veja o modelo antes"
+    ],
+    "cta": "Confira se o seu está na lista",
+    "path": "/kindle-antigo-parou-loja/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle antigo sem acesso à loja: veja se o seu modelo foi afetado (2026)",
+    "description": "Desde 20/05/2026, Kindles lançados até 2012 não acessam mais a Kindle Store. Como descobrir o modelo do seu, o que continua funcionando e quando vale trocar. #kindle #amazon #ebook #leitura",
+    "alt": "Ilustração de um leitor digital antigo com teclado físico mostrando o aviso Loja indisponível"
+  },
+  {
+    "id": "pin12-scribe",
+    "theme": "navy",
+    "scene": "scribe",
+    "kicker": "Estudo e PDF",
+    "headline": "Kindle Scribe vale a pena?",
+    "items": [
+      "Tela de 11\" com caneta",
+      "3 versões: R$ 2.499 a R$ 3.899*",
+      "Para romance, é caro demais"
+    ],
+    "cta": "Compare as 3 versões",
+    "path": "/kindle-scribe-vale-a-pena/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle Scribe vale a pena? As 3 versões no Brasil e para quem compensa",
+    "description": "O Scribe é o Kindle de 11\" com caneta, feito para PDF, estudo e anotações. Veja a diferença entre as 3 versões vendidas no Brasil. *preços de lançamento. #kindlescribe #estudos #concursos #kindle",
+    "alt": "Ilustração de um leitor digital grande com anotações à mão e uma caneta ao lado",
+    "note": "*preço de lançamento na tabela da Amazon; confira o preço atual"
   }
 ]
