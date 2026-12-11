@@ -60,10 +60,10 @@ Guia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/
 ## Registro (não reenviar)
 | Short | Status | Link |
 |---|---|---|
-| kshort-presente | agendado 10/12/2026 12:00 | https://youtube.com/shorts/lCfJnsGRa7Q |
+| kshort-presente | publicado 10/12/2026 12:00 (4 visualizações no 1º dia) | https://youtube.com/shorts/lCfJnsGRa7Q |
 | kshort-vs-paperwhite | agendado 11/12/2026 12:00 | https://youtube.com/shorts/d9kBCbGlZfw |
 | kshort-antigo | agendado 12/12/2026 12:00 | https://youtube.com/shorts/NoberJdF0iQ |
 | kshort-unlimited | agendado 13/12/2026 12:00 | https://youtube.com/shorts/8tV5M6O-0zs |
-| kshort-celular | pendente (versão ilustrada pronta): enviar a partir de 10/12 para 14/12 12:00 | |
-| kshort-manga | pendente (ilustrado): enviar a partir de 10/12 para 15/12 12:00 | |
-| kshort-letra-grande | pendente (ilustrado): enviar a partir de 10/12 para 16/12 12:00 | |
+| kshort-celular | agendado 14/12/2026 12:00 (versão ilustrada) | https://youtube.com/shorts/3sObRl-XkcA |
+| kshort-manga | agendado 15/12/2026 12:00 (ilustrado) | https://youtube.com/shorts/WEnZ-SROmSA |
+| kshort-letra-grande | agendado 16/12/2026 12:00 (ilustrado) | https://youtube.com/shorts/CIVgJrnCqC8 |

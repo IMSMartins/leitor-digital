@@ -3,7 +3,7 @@
 Mecanismo de retomada: ao iniciar uma sessão, ler nesta ordem PROJECT_STATE.md → BLOCKERS.md → NEXT_ACTION.md → TASKS.md.
 Regras de idempotência: antes de publicar qualquer coisa, conferir em PROJECT_STATE.md se já foi publicada. Nunca repetir post nem ação financeira. Vendas só entram via `sales.mjs` (deduplica por ref).
 
-**Próxima ação (atual, 2026-12-09):** em 10/12, à tarde (depois de 24 h do limite diário do YouTube), enviar e programar os 3 Shorts ilustrados: kshort-celular → 14/12, kshort-manga → 15/12, kshort-letra-grande → 16/12, às 12:00. Títulos e descrições estão em marketing/shorts/shorts.json; o passo a passo do Studio está em marketing/shorts/PUBLICAR.md. O usuário pediu para ser lembrado disso. Os pins 7 a 12 já estão agendados (14 a 19/12): não agendar de novo.
+**Próxima ação (atual, 2026-12-10):** os Shorts do Kindle estão programados até 16/12 (12:00) e os pins até 19/12 (20:00). Não reenviar nem reagendar. Próximo marco: em 15/12, ler as métricas (GoatCounter, Pinterest Analytics, Studio, Associados) e escolher o que repetir. Leitura de 10/12: 5 visitas no site (3 do YouTube, 1 provavelmente teste interno), 0 impressões dos pins do Kindle, 4 visualizações no 1º Short do Kindle, 0 cliques e 0 pedidos na Amazon.
 
 **Próxima ação (anterior, 2026-12-08):** os 6 pins estão agendados (08 a 13/12, 20:00). Não agendar de novo.
 1. A partir de 2026-12-11: conferir o status do sitemap no Search Console.
