@@ -37,3 +37,8 @@
 - Horário: Kindle às 12:00 e Ventilador às 19:00, um Short de cada por dia, no máximo.
 - Gerador adaptado do projeto Ventilador: `marketing/shorts/shorts.mjs`, com a voz pt-BR do Windows e as cores do Leitor Digital. Os vídeos ficam fora do Git (`marketing/shorts/out/`, regeneráveis).
 - O link clicável fica no perfil do canal (utm_source=youtube). Para atribuir as vendas, criar o ID `imsmartins-yt-20` e mapeá-lo em TAGS_BY_SOURCE.
+
+## 2026-12-11 — Rótulo "modificado por IA" no Pinterest
+- **Decisão (do usuário):** marcar todos os pins como "modificado por IA", nos dois projetos.
+- **Por quê:** os textos e as ilustrações (vetores gerados por código escrito por IA) foram criados com IA; marcar é o mais transparente. O efeito no alcance é desconhecido.
+- **Feito:** 15 pins agendados (11–25/12) e 3 publicados editados em 11/12; horários mantidos às 20:00.

@@ -17,4 +17,4 @@ Registro do que já foi agendado (não reagendar). Fica fora de PUBLICAR.md porq
 | pin17-praia | Presentes para quem ama ler | 24/12/2026 20:00 |
 | pin18-pdf-tamanho | Kindle e leitura digital | 25/12/2026 20:00 |
 
-Ilustrações próprias (`marketing/illustrations.mjs`), sem foto, logotipo ou arte da Amazon, com o rótulo "imagem ilustrativa". O rótulo "modificado por IA" ficou desligado, como nos pins anteriores, porque os desenhos são vetoriais feitos por código, não por IA geradora de imagens.
+Ilustrações próprias (`marketing/illustrations.mjs`), sem foto, logotipo ou arte da Amazon, com o rótulo "imagem ilustrativa". Desde 11/12/2026, todos os pins do Kindle levam o rótulo "modificado por IA" do Pinterest (textos e desenhos foram criados com IA), igual ao Ventilador. Os 15 agendados e os 3 já publicados foram editados e conferidos. Ao criar pin novo, ligue "Marcar como modificado por IA".
