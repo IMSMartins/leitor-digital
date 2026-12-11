@@ -57,6 +57,33 @@ Guia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/
 
 #kindle #leitura #livros
 
+### 6 · kshort-enviar.webm (agendar 17/12 12:00)
+**Título:** Como mandar PDF e EPUB para o Kindle (3 jeitos) #shorts
+**Descrição:**
+O Kindle lê seus próprios arquivos. Veja as 3 formas de enviar PDF, EPUB e DOCX.
+
+Guia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/leitor-digital/como-enviar-pdf-epub-para-kindle. O site contém links de afiliado.
+
+#kindle #epub #pdf
+
+### 7 · kshort-colorsoft.webm (agendar 18/12 12:00)
+**Título:** Kindle Colorsoft vale a pena? Para quem a cor compensa #shorts
+**Descrição:**
+O Colorsoft custa R$ 350 a mais que o Paperwhite no lançamento. Veja para quem a tela colorida compensa.
+
+Guia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/leitor-digital/kindle-colorsoft-vale-a-pena. O site contém links de afiliado.
+
+#kindlecolorsoft #kindle #quadrinhos
+
+### 8 · kshort-signature.webm (agendar 19/12 12:00)
+**Título:** Paperwhite Signature: o que os R$ 200 a mais compram? #shorts
+**Descrição:**
+Paperwhite Signature × Paperwhite comum: a tela é a mesma. Veja o que muda e para quem compensa. Preços de lançamento da linha 2026.
+
+Guia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/leitor-digital/kindle-paperwhite-signature-vale-a-pena. O site contém links de afiliado.
+
+#kindlepaperwhite #kindle #leitura
+
 ## Registro (não reenviar)
 | Short | Status | Link |
 |---|---|---|
@@ -67,3 +94,6 @@ Guia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/
 | kshort-celular | agendado 14/12/2026 12:00 (versão ilustrada) | https://youtube.com/shorts/3sObRl-XkcA |
 | kshort-manga | agendado 15/12/2026 12:00 (ilustrado) | https://youtube.com/shorts/WEnZ-SROmSA |
 | kshort-letra-grande | agendado 16/12/2026 12:00 (ilustrado) | https://youtube.com/shorts/CIVgJrnCqC8 |
+| kshort-enviar | agendado 17/12/2026 12:00 (ilustrado) | https://youtube.com/shorts/YaqQn1uWGHg |
+| kshort-colorsoft | agendado 18/12/2026 12:00 (ilustrado) | https://youtube.com/shorts/3uKNzQQGP8E |
+| kshort-signature | agendado 19/12/2026 12:00 (ilustrado) | https://youtube.com/shorts/QzvSLKtsUiM |

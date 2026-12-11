@@ -1,6 +1,6 @@
 # Pins do Pinterest: roteiro de publicação
 
-Gerado por `render.mjs`. Imagens em `out/` (1000×1500 PNG).
+Gerado por `render.mjs`. Imagens em `out/` (1000×1500 PNG). O que já foi agendado está em `AGENDADOS.md`: não reagendar.
 
 ## Configuração (uma vez, ~10 min)
 1. Crie uma **conta comercial gratuita** em https://business.pinterest.com/pt-br. Se já tiver conta pessoal, dá para convertê-la em comercial.
@@ -111,15 +111,50 @@ Ritmo sugerido: **1 a 2 pins por dia**, na ordem abaixo. Não publique todos no 
 - **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-scribe-vale-a-pena/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin12-scribe
 - **Texto alternativo:** Ilustração de um leitor digital grande com anotações à mão e uma caneta ao lado
 
-## Registro de agendamento (pins ilustrados, conta imsmartins0725)
+## 13. pin13-enviar-arquivos.png
 
-| Pin | Pasta | Agendado |
-|---|---|---|
-| pin7-presente-ilustrado | Presentes para quem ama ler | 14/12/2026 20:00 |
-| pin8-manga | Kindle e leitura digital | 15/12/2026 20:00 |
-| pin9-letra-grande | Presentes para quem ama ler | 16/12/2026 20:00 |
-| pin10-celular | Kindle e leitura digital | 17/12/2026 20:00 |
-| pin11-kindle-antigo | Kindle e leitura digital | 18/12/2026 20:00 |
-| pin12-scribe | Kindle e leitura digital | 19/12/2026 20:00 |
+- **Pasta:** Kindle e leitura digital
+- **Título:** Como enviar PDF e EPUB para o Kindle: e-mail, site e app (passo a passo)
+- **Descrição:** O Kindle lê seus próprios arquivos: PDF, EPUB, DOCX e outros. Veja as 3 formas de enviar, onde achar o e-mail do Kindle e o que fazer se o arquivo não chegar. #kindle #epub #pdf #dicasdeleitura
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/como-enviar-pdf-epub-para-kindle/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin13-enviar-arquivos
+- **Texto alternativo:** Ilustração de um notebook com arquivos PDF, EPUB e DOCX sendo enviados para um leitor digital
 
-Ilustrações próprias (`marketing/illustrations.mjs`), sem foto, logotipo ou arte da Amazon, com o rótulo "imagem ilustrativa". O rótulo "modificado por IA" ficou desligado, como nos pins anteriores, porque os desenhos são vetoriais feitos por código, não por IA geradora de imagens.
+## 14. pin14-colorsoft.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** Kindle Colorsoft vale a pena? Para quem a tela colorida faz sentido (2026)
+- **Descrição:** O Colorsoft custa R$ 350 a mais que o Paperwhite no lançamento. Veja para quem a cor compensa (quadrinhos, livros infantis) e para quem não compensa. #kindlecolorsoft #quadrinhos #hq #kindle
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-colorsoft-vale-a-pena/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin14-colorsoft
+- **Texto alternativo:** Ilustração de um leitor digital mostrando a capa colorida de uma história em quadrinhos
+
+## 15. pin15-signature.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** Kindle Paperwhite Signature vale a pena? O que os R$ 200 a mais compram (2026)
+- **Descrição:** Signature × Paperwhite comum: 32 GB, luz automática, base de carregamento e traseira de alumínio. A tela é a mesma. Veja para quem a versão mais cara faz sentido. #kindlepaperwhite #kindle #leitura #ebook
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-paperwhite-signature-vale-a-pena/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin15-signature
+- **Texto alternativo:** Ilustração de um leitor digital em pé numa base de carregamento, com um sol e uma lua indicando a luz automática
+
+## 16. pin16-unlimited-ilustrado.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** Kindle Unlimited (Kindle+) vale a pena em 2026? Preço e a conta que importa
+- **Descrição:** R$ 24,90 por mês, até 20 livros ao mesmo tempo e sem precisar de Kindle. Veja quantos livros você precisa ler para compensar e como checar o catálogo antes de assinar. #kindleunlimited #ebook #leitura #livros
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-unlimited-vale-a-pena/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin16-unlimited-ilustrado
+- **Texto alternativo:** Ilustração de uma pilha de livros coloridos ao lado de um leitor digital e um selo com o número 20
+
+## 17. pin17-praia.png
+
+- **Pasta:** Presentes para quem ama ler
+- **Título:** Kindle na praia: qual modelo resiste à água? (Kindle × Paperwhite 2026)
+- **Descrição:** Vai ler nas férias, na praia ou na piscina? Só o Paperwhite tem resistência à água na linha 2026. Compare com o Kindle básico: tela, bateria e preço. #ferias #praia #kindle #kindlepaperwhite
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-vs-kindle-paperwhite/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin17-praia
+- **Texto alternativo:** Ilustração de um leitor digital sobre ondas do mar com gotas de água ao redor
+
+## 18. pin18-pdf-tamanho.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** PDF no Kindle fica pequeno? Por que acontece e qual modelo serve para estudar
+- **Descrição:** O PDF chega com o layout de folha A4 e encolhe numa tela de 6 ou 7 polegadas. Veja quando o Kindle comum serve para estudar e quando vale o Scribe. #estudos #concursos #pdf #kindle
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-para-estudar-pdf/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin18-pdf-tamanho
+- **Texto alternativo:** Ilustração de uma folha A4 ao lado de um leitor digital pequeno mostrando o mesmo texto encolhido

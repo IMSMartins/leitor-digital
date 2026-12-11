@@ -217,5 +217,118 @@
     "description": "O Scribe é o Kindle de 11\" com caneta, feito para PDF, estudo e anotações. Veja a diferença entre as 3 versões vendidas no Brasil. *preços de lançamento. #kindlescribe #estudos #concursos #kindle",
     "alt": "Ilustração de um leitor digital grande com anotações à mão e uma caneta ao lado",
     "note": "*preço de lançamento na tabela da Amazon; confira o preço atual"
+  },
+  {
+    "id": "pin13-enviar-arquivos",
+    "theme": "teal",
+    "scene": "enviar",
+    "kicker": "Passo a passo",
+    "headline": "Como mandar PDF e EPUB para o Kindle",
+    "items": [
+      "Por e-mail: endereço @kindle.com",
+      "Pelo site Send to Kindle",
+      "Pelo app, no menu compartilhar"
+    ],
+    "note": "MOBI não é mais aceito por e-mail: converta para EPUB",
+    "cta": "Veja o passo a passo",
+    "path": "/como-enviar-pdf-epub-para-kindle/",
+    "board": "Kindle e leitura digital",
+    "title": "Como enviar PDF e EPUB para o Kindle: e-mail, site e app (passo a passo)",
+    "description": "O Kindle lê seus próprios arquivos: PDF, EPUB, DOCX e outros. Veja as 3 formas de enviar, onde achar o e-mail do Kindle e o que fazer se o arquivo não chegar. #kindle #epub #pdf #dicasdeleitura",
+    "alt": "Ilustração de um notebook com arquivos PDF, EPUB e DOCX sendo enviados para um leitor digital"
+  },
+  {
+    "id": "pin14-colorsoft",
+    "theme": "cream",
+    "scene": "colorsoft",
+    "kicker": "Tela colorida",
+    "headline": "Kindle Colorsoft vale a pena?",
+    "items": [
+      "Compensa: HQ, livro infantil, mapas",
+      "Não compensa: só texto ou mangá P&B",
+      "R$ 1.499 no lançamento (R$ 350 a mais que o Paperwhite)"
+    ],
+    "cta": "Veja para quem compensa",
+    "path": "/kindle-colorsoft-vale-a-pena/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle Colorsoft vale a pena? Para quem a tela colorida faz sentido (2026)",
+    "description": "O Colorsoft custa R$ 350 a mais que o Paperwhite no lançamento. Veja para quem a cor compensa (quadrinhos, livros infantis) e para quem não compensa. #kindlecolorsoft #quadrinhos #hq #kindle",
+    "alt": "Ilustração de um leitor digital mostrando a capa colorida de uma história em quadrinhos"
+  },
+  {
+    "id": "pin15-signature",
+    "theme": "navy",
+    "scene": "signature",
+    "kicker": "Paperwhite Signature",
+    "headline": "O que os R$ 200 a mais compram?",
+    "items": [
+      "32 GB em vez de 16 GB",
+      "Luz que se ajusta sozinha",
+      "Base de carregamento, sem cabo",
+      "Mesma tela do Paperwhite"
+    ],
+    "note": "preços de lançamento: R$ 1.349 × R$ 1.149",
+    "cta": "Vale a pena para você?",
+    "path": "/kindle-paperwhite-signature-vale-a-pena/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle Paperwhite Signature vale a pena? O que os R$ 200 a mais compram (2026)",
+    "description": "Signature × Paperwhite comum: 32 GB, luz automática, base de carregamento e traseira de alumínio. A tela é a mesma. Veja para quem a versão mais cara faz sentido. #kindlepaperwhite #kindle #leitura #ebook",
+    "alt": "Ilustração de um leitor digital em pé numa base de carregamento, com um sol e uma lua indicando a luz automática"
+  },
+  {
+    "id": "pin16-unlimited-ilustrado",
+    "theme": "red",
+    "scene": "unlimited",
+    "kicker": "Kindle+ (Unlimited)",
+    "headline": "Assinatura de livros: compensa?",
+    "items": [
+      "R$ 24,90 por mês, sem fidelidade",
+      "Até 20 livros ao mesmo tempo",
+      "Funciona no app do celular",
+      "Confira se seus livros estão no catálogo"
+    ],
+    "cta": "Faça a conta",
+    "path": "/kindle-unlimited-vale-a-pena/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle Unlimited (Kindle+) vale a pena em 2026? Preço e a conta que importa",
+    "description": "R$ 24,90 por mês, até 20 livros ao mesmo tempo e sem precisar de Kindle. Veja quantos livros você precisa ler para compensar e como checar o catálogo antes de assinar. #kindleunlimited #ebook #leitura #livros",
+    "alt": "Ilustração de uma pilha de livros coloridos ao lado de um leitor digital e um selo com o número 20"
+  },
+  {
+    "id": "pin17-praia",
+    "theme": "teal",
+    "scene": "agua",
+    "kicker": "Férias",
+    "headline": "Vai ler na praia ou na piscina?",
+    "items": [
+      "Só o Paperwhite resiste à água",
+      "Kindle básico: melhor longe da água",
+      "Bateria: até 12 × até 6 semanas*"
+    ],
+    "note": "*dados declarados pela Amazon",
+    "cta": "Kindle ou Paperwhite?",
+    "path": "/kindle-vs-kindle-paperwhite/",
+    "board": "Presentes para quem ama ler",
+    "title": "Kindle na praia: qual modelo resiste à água? (Kindle × Paperwhite 2026)",
+    "description": "Vai ler nas férias, na praia ou na piscina? Só o Paperwhite tem resistência à água na linha 2026. Compare com o Kindle básico: tela, bateria e preço. #ferias #praia #kindle #kindlepaperwhite",
+    "alt": "Ilustração de um leitor digital sobre ondas do mar com gotas de água ao redor"
+  },
+  {
+    "id": "pin18-pdf-tamanho",
+    "theme": "cream",
+    "scene": "estudar",
+    "kicker": "Estudos",
+    "headline": "PDF no Kindle: por que fica pequeno?",
+    "items": [
+      "PDF mantém o layout da folha A4",
+      "Em tela de 6–7\", a letra encolhe",
+      "Para muito PDF: Scribe (11\")"
+    ],
+    "cta": "Veja o guia para estudar",
+    "path": "/kindle-para-estudar-pdf/",
+    "board": "Kindle e leitura digital",
+    "title": "PDF no Kindle fica pequeno? Por que acontece e qual modelo serve para estudar",
+    "description": "O PDF chega com o layout de folha A4 e encolhe numa tela de 6 ou 7 polegadas. Veja quando o Kindle comum serve para estudar e quando vale o Scribe. #estudos #concursos #pdf #kindle",
+    "alt": "Ilustração de uma folha A4 ao lado de um leitor digital pequeno mostrando o mesmo texto encolhido"
   }
 ]

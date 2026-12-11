@@ -244,5 +244,119 @@
         "art": "letra"
       }
     ]
+  },
+  {
+    "id": "kshort-enviar",
+    "title": "Como mandar PDF e EPUB para o Kindle (3 jeitos) #shorts",
+    "page": "/como-enviar-pdf-epub-para-kindle/",
+    "description": "O Kindle lê seus próprios arquivos. Veja as 3 formas de enviar PDF, EPUB e DOCX.\n\nGuia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/leitor-digital/como-enviar-pdf-epub-para-kindle. O site contém links de afiliado.\n\n#kindle #epub #pdf",
+    "scenes": [
+      {
+        "kicker": "SEUS ARQUIVOS NO KINDLE",
+        "text": "PDF e EPUB também vão para o Kindle",
+        "say": "Sabia que dá para mandar seus próprios PDFs e EPUBs para o Kindle? São três jeitos.",
+        "art": "enviar"
+      },
+      {
+        "kicker": "1 · POR E-MAIL",
+        "text": "Mande para o endereço @kindle.com",
+        "say": "Primeiro: por e-mail. Cada Kindle tem um endereço que termina em arroba kindle ponto com. Antes, autorize o seu e-mail no site da Amazon.",
+        "art": "enviar"
+      },
+      {
+        "kicker": "2 · PELO SITE",
+        "text": "Arraste o arquivo no Send to Kindle",
+        "say": "Segundo: pelo site Send to Kindle. É só arrastar o arquivo para a página.",
+        "art": "enviar"
+      },
+      {
+        "kicker": "3 · PELO CELULAR",
+        "text": "Compartilhe pelo app do Kindle",
+        "say": "Terceiro: pelo celular, no menu compartilhar do app do Kindle.",
+        "art": "enviar"
+      },
+      {
+        "kicker": "ATENÇÃO",
+        "text": "MOBI não vai mais por e-mail: use EPUB",
+        "say": "Atenção: arquivos MOBI não são mais aceitos por e-mail. Converta para EPUB. Passo a passo no link do perfil.",
+        "art": "enviar"
+      }
+    ]
+  },
+  {
+    "id": "kshort-colorsoft",
+    "title": "Kindle Colorsoft vale a pena? Para quem a cor compensa #shorts",
+    "page": "/kindle-colorsoft-vale-a-pena/",
+    "description": "O Colorsoft custa R$ 350 a mais que o Paperwhite no lançamento. Veja para quem a tela colorida compensa.\n\nGuia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/leitor-digital/kindle-colorsoft-vale-a-pena. O site contém links de afiliado.\n\n#kindlecolorsoft #kindle #quadrinhos",
+    "scenes": [
+      {
+        "kicker": "KINDLE COLORSOFT",
+        "text": "Tela colorida: vale a pena?",
+        "say": "O Kindle Colorsoft tem tela colorida. Mas vale a pena para você?",
+        "art": "colorsoft"
+      },
+      {
+        "kicker": "PREÇO DE LANÇAMENTO",
+        "text": "R$ 1.499: R$ 350 a mais que o Paperwhite",
+        "say": "Ele foi lançado por mil quatrocentos e noventa e nove reais, trezentos e cinquenta a mais que o Paperwhite.",
+        "art": "colorsoft"
+      },
+      {
+        "kicker": "COMPENSA SE VOCÊ LÊ",
+        "text": "HQ colorida, livro infantil, mapas",
+        "say": "Compensa se você lê quadrinhos coloridos, livros infantis ilustrados ou livros com mapas e gráficos.",
+        "art": "colorsoft"
+      },
+      {
+        "kicker": "NÃO COMPENSA SE",
+        "text": "Você lê só texto ou mangá P&B",
+        "say": "Não compensa se você lê quase só texto, ou mangás em preto e branco. Aí o Paperwhite entrega o mesmo por menos.",
+        "art": "colorsoft"
+      },
+      {
+        "kicker": "ANTES DE COMPRAR",
+        "text": "Confira a data de entrega na loja",
+        "say": "E confira a data de entrega na página do produto. Guia completo no link do perfil.",
+        "art": "colorsoft"
+      }
+    ]
+  },
+  {
+    "id": "kshort-signature",
+    "title": "Paperwhite Signature: o que os R$ 200 a mais compram? #shorts",
+    "page": "/kindle-paperwhite-signature-vale-a-pena/",
+    "description": "Paperwhite Signature × Paperwhite comum: a tela é a mesma. Veja o que muda e para quem compensa. Preços de lançamento da linha 2026.\n\nGuia completo: link no perfil do canal (Leitor Digital) ou imsmartins.github.io/leitor-digital/kindle-paperwhite-signature-vale-a-pena. O site contém links de afiliado.\n\n#kindlepaperwhite #kindle #leitura",
+    "scenes": [
+      {
+        "kicker": "PAPERWHITE SIGNATURE",
+        "text": "R$ 200 a mais. O que muda?",
+        "say": "O Paperwhite Signature custa duzentos reais a mais que o Paperwhite comum no lançamento. O que muda?",
+        "art": "signature"
+      },
+      {
+        "kicker": "A TELA",
+        "text": "É a mesma do Paperwhite",
+        "say": "Primeiro: a tela e a leitura são as mesmas. A diferença está no conforto.",
+        "art": "signature"
+      },
+      {
+        "kicker": "O QUE ELE ADICIONA",
+        "text": "32 GB e luz que se ajusta sozinha",
+        "say": "Ele tem trinta e dois gigas em vez de dezesseis, e a luz se ajusta sozinha ao ambiente.",
+        "art": "signature"
+      },
+      {
+        "kicker": "E MAIS",
+        "text": "Base de carregamento, sem cabo",
+        "say": "E carrega apoiado numa base, sem cabo.",
+        "art": "signature"
+      },
+      {
+        "kicker": "PARA QUEM",
+        "text": "Muito mangá, PDF ou presente especial",
+        "say": "Vale para quem guarda muitos mangás ou PDFs, ou para um presente especial. Para livros de texto, o comum resolve. Guia no link do perfil.",
+        "art": "signature"
+      }
+    ]
   }
 ]

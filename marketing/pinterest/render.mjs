@@ -110,7 +110,7 @@ for (const p of pins) {
 const md = [
   '# Pins do Pinterest: roteiro de publicação',
   '',
-  'Gerado por `render.mjs`. Imagens em `out/` (1000×1500 PNG).',
+  'Gerado por `render.mjs`. Imagens em `out/` (1000×1500 PNG). O que já foi agendado está em `AGENDADOS.md`: não reagendar.',
   '',
   '## Configuração (uma vez, ~10 min)',
   '1. Crie uma **conta comercial gratuita** em https://business.pinterest.com/pt-br. Se já tiver conta pessoal, dá para convertê-la em comercial.',

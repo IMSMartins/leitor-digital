@@ -3,7 +3,9 @@
 Mecanismo de retomada: ao iniciar uma sessão, ler nesta ordem PROJECT_STATE.md → BLOCKERS.md → NEXT_ACTION.md → TASKS.md.
 Regras de idempotência: antes de publicar qualquer coisa, conferir em PROJECT_STATE.md se já foi publicada. Nunca repetir post nem ação financeira. Vendas só entram via `sales.mjs` (deduplica por ref).
 
-**Próxima ação (atual, 2026-12-10):** os Shorts do Kindle estão programados até 16/12 (12:00) e os pins até 19/12 (20:00). Não reenviar nem reagendar. Próximo marco: em 15/12, ler as métricas (GoatCounter, Pinterest Analytics, Studio, Associados) e escolher o que repetir. Leitura de 10/12: 5 visitas no site (3 do YouTube, 1 provavelmente teste interno), 0 impressões dos pins do Kindle, 4 visualizações no 1º Short do Kindle, 0 cliques e 0 pedidos na Amazon.
+**Próxima ação (atual, 2026-12-11):** mais 6 pins ilustrados agendados (20 a 25/12, 20:00; registro em `marketing/pinterest/AGENDADOS.md`) e mais 3 Shorts ilustrados programados (17, 18 e 19/12, 12:00; registro em `marketing/shorts/PUBLICAR.md`). Calendário do Kindle: Shorts diários até 19/12 e pins diários até 25/12. Não reenviar. Marco seguinte continua 15/12 (leitura de métricas).
+
+**Próxima ação (anterior, 2026-12-10):** os Shorts do Kindle estão programados até 16/12 (12:00) e os pins até 19/12 (20:00). Não reenviar nem reagendar. Próximo marco: em 15/12, ler as métricas (GoatCounter, Pinterest Analytics, Studio, Associados) e escolher o que repetir. Leitura de 10/12: 5 visitas no site (3 do YouTube, 1 provavelmente teste interno), 0 impressões dos pins do Kindle, 4 visualizações no 1º Short do Kindle, 0 cliques e 0 pedidos na Amazon.
 
 **Próxima ação (anterior, 2026-12-08):** os 6 pins estão agendados (08 a 13/12, 20:00). Não agendar de novo.
 1. A partir de 2026-12-11: conferir o status do sitemap no Search Console.
