@@ -42,3 +42,7 @@
 - **Decisão (do usuário):** marcar todos os pins como "modificado por IA", nos dois projetos.
 - **Por quê:** os textos e as ilustrações (vetores gerados por código escrito por IA) foram criados com IA; marcar é o mais transparente. O efeito no alcance é desconhecido.
 - **Feito:** 15 pins agendados (11–25/12) e 3 publicados editados em 11/12; horários mantidos às 20:00.
+
+## 2026-12-14 — Domínio próprio: ainda não
+- **Decisão (do usuário):** não registrar domínio por enquanto. Seguir com o endereço atual e com links clicáveis via vídeo longo e "vídeo relacionado" (ver `marketing/PLANO-CLIQUES.md`).
+- **Rever:** se a meta de 22/12 (20 visitas por semana vindas de YouTube e Pinterest) não for atingida.

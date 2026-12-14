@@ -50,4 +50,4 @@ Vale para os dois projetos (Kindle e Ventilador). Escrita em 14/12/2026 a partir
 2. Roteiro e produção dos 2 vídeos longos.
 3. "Vídeo relacionado" nos Shorts publicados e programados.
 4. Os 3 primeiros pins de isca.
-5. Domínio: aguarda a sua decisão.
+5. Domínio: recusado por enquanto (14/12). Rever depois de 22/12.
