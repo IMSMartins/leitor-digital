@@ -3,7 +3,9 @@
 Mecanismo de retomada: ao iniciar uma sessão, ler nesta ordem PROJECT_STATE.md → BLOCKERS.md → NEXT_ACTION.md → TASKS.md.
 Regras de idempotência: antes de publicar qualquer coisa, conferir em PROJECT_STATE.md se já foi publicada. Nunca repetir post nem ação financeira. Vendas só entram via `sales.mjs` (deduplica por ref).
 
-**Próxima ação (atual, 2026-12-11):** mais 6 pins ilustrados agendados (20 a 25/12, 20:00; registro em `marketing/pinterest/AGENDADOS.md`) e mais 3 Shorts ilustrados programados (17, 18 e 19/12, 12:00; registro em `marketing/shorts/PUBLICAR.md`). Calendário do Kindle: Shorts diários até 19/12 e pins diários até 25/12. Não reenviar. Marco seguinte continua 15/12 (leitura de métricas).
+**Próxima ação (atual, 2026-12-14):** em 15/12, apresentar e executar `marketing/PLANO-CLIQUES.md` (o conteúdo é visto, mas ninguém chega ao site). Ordem: links no perfil do canal, 2 vídeos longos com links clicáveis, "vídeo relacionado" nos Shorts e pins de isca. Domínio próprio só com autorização. Métricas de 11 a 14/12 estão em METRICS.md.
+
+**Próxima ação (anterior, 2026-12-11):** mais 6 pins ilustrados agendados (20 a 25/12, 20:00; registro em `marketing/pinterest/AGENDADOS.md`) e mais 3 Shorts ilustrados programados (17, 18 e 19/12, 12:00; registro em `marketing/shorts/PUBLICAR.md`). Calendário do Kindle: Shorts diários até 19/12 e pins diários até 25/12. Não reenviar. Marco seguinte continua 15/12 (leitura de métricas).
 
 **Próxima ação (anterior, 2026-12-10):** os Shorts do Kindle estão programados até 16/12 (12:00) e os pins até 19/12 (20:00). Não reenviar nem reagendar. Próximo marco: em 15/12, ler as métricas (GoatCounter, Pinterest Analytics, Studio, Associados) e escolher o que repetir. Leitura de 10/12: 5 visitas no site (3 do YouTube, 1 provavelmente teste interno), 0 impressões dos pins do Kindle, 4 visualizações no 1º Short do Kindle, 0 cliques e 0 pedidos na Amazon.
 
