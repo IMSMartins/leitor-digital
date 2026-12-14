@@ -11,7 +11,8 @@ Gerado por `render.mjs`. Imagens em `out/` (1000×1500 PNG). O que já foi agend
 ## Como publicar cada pin
 1. Clique em **Criar → Pin**, envie a imagem e cole título, descrição, link e texto alternativo, nessa ordem.
 2. Em vez de publicar na hora, use **Publicar mais tarde** para agendar. O Pinterest permite agendar com antecedência, então dá para programar todos de uma vez, um por dia.
-3. Não altere o link: o final `?utm_source=pinterest...` é o que identifica as visitas vindas do Pinterest no GoatCounter.
+3. Ligue **Marcar como modificado por IA** em todo pin (decisão de 11/12/2026).
+4. Não altere o link: o final `?utm_source=pinterest...` é o que identifica as visitas vindas do Pinterest no GoatCounter.
 
 Ritmo sugerido: **1 a 2 pins por dia**, na ordem abaixo. Não publique todos no mesmo dia. Depois do pin 6, peça novas variações.
 
@@ -158,3 +159,27 @@ Ritmo sugerido: **1 a 2 pins por dia**, na ordem abaixo. Não publique todos no 
 - **Descrição:** O PDF chega com o layout de folha A4 e encolhe numa tela de 6 ou 7 polegadas. Veja quando o Kindle comum serve para estudar e quando vale o Scribe. #estudos #concursos #pdf #kindle
 - **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-para-estudar-pdf/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin18-pdf-tamanho
 - **Texto alternativo:** Ilustração de uma folha A4 ao lado de um leitor digital pequeno mostrando o mesmo texto encolhido
+
+## 19. pin19-resumo-5.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** Os 5 Kindles de 2026 lado a lado: tela, água e preço de lançamento
+- **Descrição:** Kindle, Paperwhite, Paperwhite Signature, Colorsoft e Scribe num resumo só: tamanho de tela, resistência à água e preço de lançamento de cada um, e para quem cada modelo serve. #kindle #kindlepaperwhite #leitura #ebook
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin19-resumo-5
+- **Texto alternativo:** Ilustração de um leitor digital saindo de uma caixa de presente, com o resumo de dois modelos de Kindle
+
+## 20. pin20-presente-antes.png
+
+- **Pasta:** Presentes para quem ama ler
+- **Título:** Kindle de presente: 3 coisas para conferir antes de comprar (Natal 2026)
+- **Descrição:** Antes de comprar um Kindle de presente, confira o prazo de entrega, a capa compatível com o modelo e se quem recebe tem conta Amazon. O guia explica cada ponto. #presentedenatal #kindle #presenteparaleitores
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-de-presente/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin20-presente-antes
+- **Texto alternativo:** Ilustração de um leitor digital saindo de uma caixa de presente vermelha
+
+## 21. pin21-scribe-luz.png
+
+- **Pasta:** Kindle e leitura digital
+- **Título:** Kindle Scribe 16 GB ou 32 GB? Só uma versão tem luz frontal
+- **Descrição:** O Kindle Scribe tem versões de 16 GB e 32 GB, e só uma delas tem luz frontal para ler no escuro. Veja qual é e para quem o Scribe compensa. #kindlescribe #kindle #estudos #pdf
+- **Link de destino:** https://imsmartins.github.io/leitor-digital/kindle-scribe-vale-a-pena/?utm_source=pinterest&utm_medium=social&utm_campaign=natal2026&utm_content=pin21-scribe-luz
+- **Texto alternativo:** Ilustração de um Kindle Scribe com uma caneta escrevendo sobre um PDF

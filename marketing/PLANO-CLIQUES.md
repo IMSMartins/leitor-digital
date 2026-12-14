@@ -51,3 +51,10 @@ Vale para os dois projetos (Kindle e Ventilador). Escrita em 14/12/2026 a partir
 3. "Vídeo relacionado" nos Shorts publicados e programados.
 4. Os 3 primeiros pins de isca.
 5. Domínio: recusado por enquanto (14/12). Rever depois de 22/12.
+
+## Andamento (14/12/2026)
+- Links do perfil do canal: já estavam configurados (Guia Ventilador e Leitor Digital).
+- Vídeo longo do Kindle publicado: https://youtu.be/PEFVZa9ANc0 (4:32, 9 capítulos, links clicáveis com utm_campaign=longo). Gerador: `marketing/longos/longos.mjs`; roteiro: `longos.json`.
+- "Vídeo relacionado" apontando para ele nos 10 Shorts do Kindle (4 publicados e 6 programados até 19/12).
+- 3 pins de isca agendados para 15, 16 e 17/12 às 12:00 (pin19 a pin21).
+- Ventilador: a sessão do Ventilador ficou com a parte dela (vídeo longo próprio, vídeo relacionado e pins de isca).

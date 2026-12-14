@@ -330,5 +330,59 @@
     "title": "PDF no Kindle fica pequeno? Por que acontece e qual modelo serve para estudar",
     "description": "O PDF chega com o layout de folha A4 e encolhe numa tela de 6 ou 7 polegadas. Veja quando o Kindle comum serve para estudar e quando vale o Scribe. #estudos #concursos #pdf #kindle",
     "alt": "Ilustração de uma folha A4 ao lado de um leitor digital pequeno mostrando o mesmo texto encolhido"
+  },
+  {
+    "id": "pin19-resumo-5",
+    "theme": "teal",
+    "scene": "presente",
+    "kicker": "Linha 2026",
+    "headline": "Os 5 Kindles de 2026 num resumo só",
+    "items": [
+      "Kindle: 6\" · R$ 899",
+      "Paperwhite: 7\" · resiste à água · R$ 1.149",
+      "+ Signature, Colorsoft e Scribe no guia"
+    ],
+    "cta": "Veja os 5 lado a lado",
+    "path": "/",
+    "board": "Kindle e leitura digital",
+    "title": "Os 5 Kindles de 2026 lado a lado: tela, água e preço de lançamento",
+    "description": "Kindle, Paperwhite, Paperwhite Signature, Colorsoft e Scribe num resumo só: tamanho de tela, resistência à água e preço de lançamento de cada um, e para quem cada modelo serve. #kindle #kindlepaperwhite #leitura #ebook",
+    "alt": "Ilustração de um leitor digital saindo de uma caixa de presente, com o resumo de dois modelos de Kindle"
+  },
+  {
+    "id": "pin20-presente-antes",
+    "theme": "red",
+    "scene": "presente",
+    "kicker": "Natal 2026",
+    "headline": "Vai dar Kindle de presente? Confira 3 coisas antes",
+    "items": [
+      "1. O prazo de entrega",
+      "2. A capa certa para o modelo",
+      "3. A conta de quem recebe"
+    ],
+    "cta": "Veja os detalhes no guia",
+    "path": "/kindle-de-presente/",
+    "board": "Presentes para quem ama ler",
+    "title": "Kindle de presente: 3 coisas para conferir antes de comprar (Natal 2026)",
+    "description": "Antes de comprar um Kindle de presente, confira o prazo de entrega, a capa compatível com o modelo e se quem recebe tem conta Amazon. O guia explica cada ponto. #presentedenatal #kindle #presenteparaleitores",
+    "alt": "Ilustração de um leitor digital saindo de uma caixa de presente vermelha"
+  },
+  {
+    "id": "pin21-scribe-luz",
+    "theme": "navy",
+    "scene": "scribe",
+    "kicker": "Antes de comprar",
+    "headline": "Kindle Scribe: qual versão tem luz?",
+    "items": [
+      "16 GB: R$ 2.499 no lançamento",
+      "32 GB: R$ 2.999 no lançamento",
+      "Só uma delas tem luz frontal"
+    ],
+    "cta": "Veja qual no guia",
+    "path": "/kindle-scribe-vale-a-pena/",
+    "board": "Kindle e leitura digital",
+    "title": "Kindle Scribe 16 GB ou 32 GB? Só uma versão tem luz frontal",
+    "description": "O Kindle Scribe tem versões de 16 GB e 32 GB, e só uma delas tem luz frontal para ler no escuro. Veja qual é e para quem o Scribe compensa. #kindlescribe #kindle #estudos #pdf",
+    "alt": "Ilustração de um Kindle Scribe com uma caneta escrevendo sobre um PDF"
   }
 ]

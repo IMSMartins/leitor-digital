@@ -2,3 +2,6 @@ node_modules/
 site/dist/
 .env
 marketing/shorts/out/
+marketing/longos/out/*.webm
+marketing/longos/out/audio/
+marketing/longos/out/render.log
