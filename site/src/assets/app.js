@@ -19,7 +19,7 @@
   } catch (e) { /* em caso de erro, mantém a tag padrão */ }
   function retag(root) {
     if (!chTag) return;
-    root.querySelectorAll('a[href*="amazon.com.br"]').forEach(function (a) {
+    root.querySelectorAll('a[href^="https://www.amazon.com.br/"]').forEach(function (a) {
       var u = new URL(a.href); u.searchParams.set('tag', chTag); a.href = u.toString();
     });
   }

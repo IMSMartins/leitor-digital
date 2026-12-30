@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { fingerprint, resolveLastmod, todayBR } from './lastmod.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const prod = process.argv.includes('--prod');
@@ -67,12 +68,25 @@ const tagMeta = Object.keys(cfg.tagsBySource).length
   ? `<meta name="aff-tags" content="${esc(JSON.stringify(cfg.tagsBySource))}">`
   : '';
 
+const lastmodFile = join(root, 'lastmod.json');
+const known = existsSync(lastmodFile) ? JSON.parse(readFileSync(lastmodFile, 'utf8')) : {};
+const lastmod = {};
+const today = todayBR();
+
+// Os botões abrem uma busca, que pode misturar modelos de anos diferentes
+const AVISO = '<p class="note">A busca da Amazon pode mostrar gerações diferentes. Confira a geração na ficha do produto e a disponibilidade no Brasil.</p>';
+
 const urls = [];
+const pins = new Set();
 for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort()) {
-  const { meta, body } = parsePage(readFileSync(join(pagesDir, file), 'utf8'));
+  const { meta, body: source } = parsePage(readFileSync(join(pagesDir, file), 'utf8'));
+  const body = source.replaceAll('{{aviso}}', AVISO);
   const slug = file === 'index.html' ? '' : file.replace(/\.html$/, '');
   const path = slug ? `/${slug}/` : '/';
   const canonical = cfg.siteUrl + path;
+  const key = slug || 'index';
+  lastmod[key] = resolveLastmod(known[key], fingerprint({ ...meta, body }), today);
+  const updated = lastmod[key].date;
   let html = body.replace(/\{\{amz:([^}]+)\}\}/g, (_, q) => esc(amazonUrl(q.trim(), cfg.amazonTag)));
   const contactHtml = /^https?:\/\//.test(cfg.contact || '')
     ? `<a href="${esc(cfg.contact)}" rel="noopener">${esc(cfg.contact.replace(/^https?:\/\//, ''))}</a>`
@@ -80,6 +94,7 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort
   html = html.replaceAll('{{contact}}', contactHtml);
   // Imagem do pin: og:image + bloco visível (permite salvar no Pinterest a partir da página)
   const ogImage = meta.pin ? `<meta property="og:image" content="${esc(cfg.siteUrl)}/assets/pins/${esc(meta.pin)}.png">` : '';
+  if (meta.pin) pins.add(`${meta.pin}.png`);
   if (meta.pin) html += `
 <figure class="pin"><img src="/assets/pins/${esc(meta.pin)}.png" alt="${esc(meta.pinAlt || '')}" width="1000" height="1500" loading="lazy"><figcaption>Gostou? Salve este guia no Pinterest para consultar depois.</figcaption></figure>
 `;
@@ -88,7 +103,7 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort
     .replaceAll('{{description}}', esc(meta.description || ''))
     .replaceAll('{{canonical}}', esc(canonical))
     .replaceAll('{{siteName}}', esc(cfg.siteName))
-    .replaceAll('{{updated}}', esc(meta.updated || ''))
+    .replaceAll('{{updated}}', updated.split('-').reverse().join('/'))
     .replaceAll('{{analytics}}', analytics)
     .replaceAll('{{verification}}', verification + tagMeta)
     .replaceAll('{{ogImage}}', ogImage)
@@ -97,13 +112,18 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort
   const outDir = slug ? join(dist, slug) : dist;
   mkdirSync(outDir, { recursive: true });
   writeFileSync(join(outDir, 'index.html'), withBase(page));
-  if (meta.noindex !== 'true') urls.push({ loc: canonical, lastmod: meta.updated });
+  if (meta.noindex !== 'true') urls.push({ loc: canonical, lastmod: updated });
 }
 
 writeFileSync(join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  urls.map((u) => `  <url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n') +
+  urls.map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join('\n') +
   `\n</urlset>\n`);
+// Só vão para o site as imagens que alguma página usa
+for (const f of readdirSync(join(dist, 'assets', 'pins'))) if (!pins.has(f)) rmSync(join(dist, 'assets', 'pins', f));
+
+const registry = JSON.stringify(lastmod, null, 2) + '\n';
+if (JSON.stringify(known, null, 2) + '\n' !== registry) writeFileSync(lastmodFile, registry);
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${cfg.siteUrl}/sitemap.xml\n`);
 writeFileSync(join(dist, '.nojekyll'), '');
 if (existsSync(join(root, 'src', '404.html'))) cpSync(join(root, 'src', '404.html'), join(dist, '404.html'));
